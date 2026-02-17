@@ -35,7 +35,7 @@ O **Spring Framework** é um dos frameworks mais populares do ecossistema Java, 
 * **DI (_Dependency Injection_):** As dependências são injetadas automaticamente, promovendo baixo acoplamento e maior testabilidade.
 * **Modularidade:** O Spring é composto por diversos módulos (Core, Web, Data, Security, etc.), permitindo uso sob demanda.
 
-## O que é o Spring Boot?
+## Introdução sobre o Spring Boot
 
 O **Spring Boot** é uma extensão do Spring criada para simplificar drasticamente o processo de configuração e inicialização de aplicações.
 
