@@ -4,7 +4,7 @@
 4. [Introduction to Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Introduction-to-Spring-Boot)
 5. [Overview of the Spring Boot Application We Will Build](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Overview-of-the-Spring-Boot-Application-We-Will-Build)
 6. [Spring Framework](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Spring-Framework)
-7. [Spring Boot]()
+7. [Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Spring-Boot)
 8. []()
 9. []()
 10. []()
