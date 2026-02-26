@@ -1,13 +1,10 @@
 * [Home](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki)
-* [Introduction to Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Introduction-to-Spring-Boot)
-* [Overview](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Overview)
-* [Overview of the Spring Boot Application We Will Build](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Overview-of-the-Spring-Boot-Application-We-Will-Build)
-* [Setting up your Development Environment](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Setting-up-your-development-environment)
 
 ---
 
 * [Section 1 - Introduction](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-1-Introduction)
 * [Section 2 - Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-2-Building-a-Spring-Boot-Web-App)
+  * [Introduction to Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Introduction-to-Spring-Boot)
 * [Section 3 - Performing Dependency Injection with Spring]()
 * [Section 4 - Introduction to RESTful Web Services]()
 * [Section 5 - Using Project Lombok with Spring Boot]()
