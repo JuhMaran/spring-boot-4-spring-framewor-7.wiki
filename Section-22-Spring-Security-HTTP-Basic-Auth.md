@@ -1,5 +1,5 @@
 224. [Introduction to using HTTP Basic Auth with Spring Security](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Introduction-to-using-HTTP-Basic-Auth-with-Spring-Security)  
-225. [Adding Spring Security Dependencies]()  
+225. [Adding Spring Security Dependencies](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Adding-Spring-Security-Dependencies)  
 226. [Calling Rest API with Postman and HTTP Basic](url)  
 227. [Customizing User Name and Password](url)  
 228. [Testing Spring Security with JUnit5](url)
