@@ -320,5 +320,48 @@ O foco é maturidade técnica e postura profissional.
 
 A aula reforça que **saber pedir ajuda é uma competência técnica**, não apenas social.
 
+---
 
+## Conclusão Geral (Aulas 5–10)
 
+Essas aulas não ensinam Spring diretamente — ensinam como se tornar um desenvolvedor profissional dentro do ecossistema Spring.
+
+Elas consolidam três pilares:
+
+### 1. Base Técnica Sólida
+
+- Java LTS
+- Maven
+- IDE adequada
+- Ambiente validado
+
+### 2. Mentalidade Profissional
+
+- Valor do suporte
+- Custo oculto de ferramentas
+- Investimento em produtividade
+
+### 3. Competência de Resolução de Problemas
+
+- Troubleshooting estruturado
+- Comunicação clara
+- Uso inteligente de comunidade
+- Reprodutibilidade técnica
+
+---
+
+## Síntese Estratégica
+
+As aulas 1–4 apresentam o mapa da jornada.
+
+As aulas 5–10 ensinam **como caminhar nessa jornada sem se perder**.
+
+Elas constroem não apenas conhecimento técnico, mas:
+
+- Autonomia
+- Disciplina
+- Comunicação técnica
+- Mentalidade enterprise
+- Integração comunitária
+
+Em termos formativos, essa seção transforma o aluno de “iniciante curioso” em **desenvolvedor em formação com postura profissional**.
