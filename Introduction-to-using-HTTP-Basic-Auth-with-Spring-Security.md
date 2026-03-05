@@ -1,0 +1,1 @@
+# Introduction to using HTTP Basic Auth with Spring Security
