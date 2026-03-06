@@ -25,4 +25,4 @@
 * [20](url)
 * [21- Testing Spring RestTemplate](url)
 * [22- Spring Security HTTP Basic Auth](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-22-Spring-Security-HTTP-Basic-Auth)
-* [23- Spring Authorization Server](url)
+* [23- Spring Authorization Server](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/23-Spring-Authorization-Server)
