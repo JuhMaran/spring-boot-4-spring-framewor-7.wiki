@@ -27,7 +27,7 @@
 * [22- Spring Security HTTP Basic Auth](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-22-Spring-Security-HTTP-Basic-Auth)
 * [23- Spring Authorization Server](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/23-Spring-Authorization-Server)
 * [24- text](url)
-* [25- Spring RestTemplate with OAuth2](url)
+* [25- Spring RestTemplate with OAuth2](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/25-Spring-RestTemplate-with-OAuth2)
 * [26- text](url)
 * [27- text](url)
 * [28- text](url)
