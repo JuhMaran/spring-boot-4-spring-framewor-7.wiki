@@ -71,8 +71,6 @@ spring.security.oauth2.client
 | `registration` | Define os clientes OAuth2 utilizados pela aplicação |
 | `provider`     | Define os endpoints do Authorization Server         |
 
----
-
 ## Propriedades de `registration`
 
 Cada entrada na seção `registration` representa um **cliente OAuth2 registrado no Authorization Server**.
@@ -177,3 +175,61 @@ spring:
             client-id: oidc-client
             client-secret: secret
 ```
+
+## Fluxo OAuth2 — Authorization Code
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant Client as Spring Boot Client
+    participant AuthServer as Authorization Server
+
+    User->>Client: Acessa aplicação
+    Client->>AuthServer: Redirect /oauth2/authorize
+    AuthServer->>User: Solicita autenticação
+    User->>AuthServer: Credenciais
+    AuthServer->>Client: Redirect com Authorization Code
+    Client->>AuthServer: POST /oauth2/token
+    AuthServer->>Client: Access Token
+    Client->>User: Usuário autenticado
+```
+
+## Fluxo OAuth2 — Client Credentials
+
+```mermaid
+sequenceDiagram
+    participant ServiceA
+    participant AuthServer as Authorization Server
+    participant ServiceB as Resource Server
+
+    ServiceA->>AuthServer: POST /oauth2/token (client_credentials)
+    AuthServer->>ServiceA: Access Token
+    ServiceA->>ServiceB: Request com Bearer Token
+    ServiceB->>ServiceB: Valida JWT (JWKS)
+    ServiceB->>ServiceA: Response autorizado
+```
+
+## Arquitetura típica com Resource Server
+
+```mermaid
+flowchart LR
+
+ClientApp["Cliente OAuth2 (Spring Boot)"]
+AuthServer["Authorization Server"]
+API["Resource Server (API protegida)"]
+
+ClientApp -->|Solicita Token| AuthServer
+AuthServer -->|Access Token| ClientApp
+ClientApp -->|Bearer Token| API
+API -->|Validação JWT| AuthServer
+```
+
+## Conclusão
+
+A configuração `spring.security.oauth2.client` permite que aplicações Spring atuem como **clientes OAuth2 ou OpenID Connect**, integrando-se com provedores de identidade externos de forma declarativa por meio do `application.yaml`.
+
+Essa abordagem simplifica a integração com **Authorization Servers**, reduzindo a necessidade de configuração manual e permitindo que aplicações Spring participem de arquiteturas modernas baseadas em **identidade federada, autenticação delegada e comunicação segura entre serviços**.
+
+
+
+
