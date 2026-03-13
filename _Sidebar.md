@@ -1,6 +1,10 @@
 * [Home](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki)
 * [Overview](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Overview)
-* [Technical Guide: Using MongoDB Commands in a Docker Environment](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Technical-Guide:-Using-MongoDB-Commands-in-a-Docker-Environment)
+
+### Technical Guide
+
+* [Using MongoDB Commands in a Docker Environment](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Technical-Guide:-Using-MongoDB-Commands-in-a-Docker-Environment)
+* [Spring MongoDB Config](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Spring-MongoDB-Config)
 
 ### Course content
 
