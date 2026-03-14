@@ -39,3 +39,13 @@
 * [29- Spring WebFlux WebTestClient](url)
 * [30- Exception Handling with Spring WebFlux](url)
 * [31- Spring Data MongoDB]()
+
+## Assignment
+
+[Assignment](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignments)
+
+## Quiz
+
+1. [Dependency Injection Quiz](url)
+2. [text](url)
+3. [text](url)
