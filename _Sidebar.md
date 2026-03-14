@@ -40,7 +40,7 @@
 * [30- Exception Handling with Spring WebFlux](url)
 * [31- Spring Data MongoDB](url)
 * [32- ](url)
-* [33- Spring WebClient](url)
+* [33- Spring WebClient](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-33-Spring-WebClient)
 * [34- ](url)
 * [35- ](url)
 
