@@ -11,7 +11,7 @@
 19. [Course Code Examples in GitHub](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/19-Course-Code-Examples-in-GitHub)
 20. [How to Determine Equality in Hibernate](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/20-How-to-Determine-Equality-in-Hibernate)
 21. [Using Spring Data Repositories](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/21-Using-Spring-Data-Repositories)
-22. [Initializing Data with Spring Boot](url)
+22. [Initializing Data with Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/22-Initializing-Data-with-Spring-Boot)
 23. [Configuring Publisher Relationships](url)
 24. [Introduction to H2 Database Console](url)
 25. [Introduction to Spring MVC](url)
