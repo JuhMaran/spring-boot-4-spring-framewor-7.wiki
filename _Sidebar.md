@@ -38,7 +38,11 @@
 * [28- Spring WebFlux Rest Services](url)
 * [29- Spring WebFlux WebTestClient](url)
 * [30- Exception Handling with Spring WebFlux](url)
-* [31- Spring Data MongoDB]()
+* [31- Spring Data MongoDB](url)
+* [32- ](url)
+* [33- Spring WebClient](url)
+* [34- ](url)
+* [35- ](url)
 
 ## Assignment
 
