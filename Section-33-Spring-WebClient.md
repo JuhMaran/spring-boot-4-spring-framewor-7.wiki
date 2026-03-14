@@ -1,5 +1,5 @@
 329. [Introduction and Create New Spring Boot Project](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/329-Introduction-and-Create-New-Spring-Boot-Project)
-330. [Get List as JSON String](url)
+330. [Get List as JSON String](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/330-Get-List-as-JSON-String)
 331. [Get List as Java Map](url)
 332. [Get List as Jackson Object](url)
 333. [Get List as Java POJOs](url)
