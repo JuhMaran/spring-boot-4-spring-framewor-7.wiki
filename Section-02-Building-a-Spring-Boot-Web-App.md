@@ -1,6 +1,6 @@
 ## Seção 02: Construindo uma Aplicação Web com Spring Boot
 
-11. [Introduction to Building a Spring Boot Web App](url)
+11. [Introduction to Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/11-Introduction-to-Building-a-Spring-Boot-Web-App)
 12. [Introduction to Spring Boot](url)
 13. [Overview of the Spring Boot Application we will build](url)
 14. [Anatomy of a Spring Boot Project](url)
