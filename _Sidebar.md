@@ -8,7 +8,7 @@
 
 ### Sections
 
-* [1- Introduction](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-1-Introduction)
+* [1- Introduction](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-01-Introduction)
 * [2- Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-02-Building-a-Spring-Boot-Web-App)
 * [3](url)
 * [4](url)
