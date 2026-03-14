@@ -50,7 +50,7 @@ Esse campo será usado como **chave primária no banco de dados**.
 
 ---
 
-### Annotation @Entity
+### Annotation `@Entity`
 
 Marcamos a classe com:
 
@@ -62,7 +62,7 @@ Essa annotation da especificação **Jakarta Persistence** informa que a classe 
 
 ---
 
-### Annotation @Id
+### Annotation `@Id`
 
 Define o campo que será a **chave primária**.
 
@@ -72,7 +72,7 @@ Define o campo que será a **chave primária**.
 
 ---
 
-### Annotation @GeneratedValue
+### Annotation `@GeneratedValue`
 
 Define que o ID será **gerado automaticamente pelo banco**.
 
