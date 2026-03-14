@@ -19,10 +19,3 @@
 27. [How to Configure Spring MVC Controllers](url)
 28. [Using Thymeleaf Templates to Generate Dynamic HTML](url)
 29. [Review of the Completed Spring Boot Project](url)
-
----
-
-## Assignment
-
-1. [Add Publisher Entity](url)
-2. [Display List of Authors](url)
