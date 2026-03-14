@@ -1,7 +1,7 @@
 329. [Introduction and Create New Spring Boot Project](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/329-Introduction-and-Create-New-Spring-Boot-Project)
 330. [Get List as JSON String](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/330-Get-List-as-JSON-String)
 331. [Get List as Java Map](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/331-Get-List-as-Java-Map)
-332. [Get List as Jackson Object](url)
+332. [Get List as Jackson Object](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/332-Get-List-as-Jackson-Object)
 333. [Get List as Java POJOs](url)
 334. [WebClient Global Configuration](url)
 335. [URI Components Builder](url)
