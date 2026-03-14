@@ -7,7 +7,7 @@
 15. [Use Spring Initilizer to Create a New Project](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/15-Use-Spring-Initilizer-to-Create-a-New-Project)
 16. [Open Spring Boot Project in IntelliJ](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/16-Open-Spring-Boot-Project-in-IntelliJ)
 17. [Using JPA Entities for Database Persistence](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/17-Using-JPA-Entities-for-Database-Persistence)
-18. [JPA Relationships - Relationships Between Tables](url)
+18. [JPA Relationships - Relationships Between Tables](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/18-JPA-Relationships-Relationships-Between-Tables)
 19. [Course Code Examples in GitHub](url)
 20. [How to Determine Equality in Hibernate](url)
 21. [Using Spring Data Repositories](url)
