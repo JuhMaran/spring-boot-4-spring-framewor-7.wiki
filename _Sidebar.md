@@ -47,7 +47,7 @@
 * [37- Spring Cloud Gateway](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-37-Spring-Cloud-Gateway)
 * [38- Spring Boot Maven Plugin](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-38-Spring-Boot-Maven-Plugin)
 * [39- Spring Boot Gradle Plugin](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-39-Spring-Boot-Gradle-Plugin)
-* [40- OpenAPI with Spring Boot](url)
+* [40- OpenAPI with Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-40-OpenAPI-with-Spring-Boot)
 
 ## Assignment
 
