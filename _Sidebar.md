@@ -44,7 +44,7 @@
 * [34- Spring WebFlux Resource Server](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-34-Spring-WebFlux-Resource-Server)
 * [35- Spring WebFlux.fn Resource Server](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-35-Spring-WebFlux.fn-Resource-Server)
 * [36- Using OAuth 2.0 with Spring WebClient](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-36-Using-OAuth-2.0-with-Spring-WebClient)
-* [37- Spring Cloud Gateway](url)
+* [37- Spring Cloud Gateway](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-37-Spring-Cloud-Gateway)
 * [38- Spring Boot Maven Plugin](url)
 * [39- Spring Boot Gradle Plugin](url)
 * [40- OpenAPI with Spring Boot](url)
