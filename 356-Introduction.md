@@ -1,40 +1,42 @@
-Como você pode perceber, é muito simples trabalhar com `Spring Cloud Gateway`. Este é, inclusive, um dos meus projetos favoritos dentro do ecossistema Spring, e eu o utilizo com bastante frequência. Ele é extremamente conveniente, especialmente em projetos menores.
+Como foi possível observar nas aulas anteriores, trabalhar com **Spring Cloud Gateway** é bastante simples. Trata-se de um dos projetos mais utilizados no ecossistema Spring e é frequentemente empregado em arquiteturas de microsserviços. Ele é especialmente conveniente em projetos menores ou em cenários onde diversos serviços precisam ser expostos através de um único ponto de entrada.
 
-Por exemplo, quando se deseja executar múltiplos serviços utilizando `Docker Compose`, é possível configurar um **API Gateway** como ponto único de entrada. Esse gateway expõe um único endpoint público e direciona as requisições para os diferentes serviços internos da aplicação. Posteriormente no curso veremos exatamente como implementar essa arquitetura.
+Um exemplo comum é a execução de múltiplos serviços utilizando **Docker Compose**, onde o **API Gateway** pode atuar como um endpoint único que expõe todos os serviços da aplicação. Posteriormente no curso será demonstrado exatamente esse cenário.
 
-Antes disso, porém, é importante compreender o processo de **build** das aplicações Spring Boot.
+Antes disso, é necessário compreender o processo de **build** das aplicações.
 
-O `Spring Boot` oferece suporte a duas ferramentas principais de build:
+O **Spring Boot** oferece suporte nativo a dois principais sistemas de build:
 
-* `Maven`
-* `Gradle`
+* **Maven**
+* **Gradle**
 
-A funcionalidade entre essas duas ferramentas é bastante semelhante. Nesta seção do curso, o foco será especificamente o **Spring Boot Maven Plugin**.
+Ambos possuem funcionalidades muito semelhantes. Nesta seção do curso, o foco será o **Spring Boot Maven Plugin**.
 
-Esse plugin oferece diversas funcionalidades úteis para o desenvolvimento de aplicações Spring Boot. Uma de suas responsabilidades principais é **compilar a aplicação Spring Boot e empacotá-la em um artefato executável**, conhecido como **fat jar**.
+Esse plugin oferece diversas capacidades importantes para o processo de build de aplicações Spring Boot. Uma das funções principais é **compilar aplicações Spring Boot e empacotá-las em um artefato conhecido como *fat jar***.
 
-Um **fat jar** é um arquivo `.jar` que contém:
+Um **fat jar** é um arquivo `.jar` executável que contém:
 
-* O código da aplicação
-* Todas as dependências necessárias
+* o código compilado da aplicação
+* todas as dependências necessárias para sua execução
 
-Ou seja, todas as bibliotecas utilizadas pelo projeto são incorporadas dentro de um único arquivo executável.
+Esse modelo simplifica significativamente o processo de deploy.
 
-Esse comportamento simplifica muito o processo de distribuição e execução da aplicação, pois basta executar o arquivo `.jar` diretamente, sem a necessidade de configurar dependências externas.
+Historicamente, aplicações Java precisavam ser empacotadas e implantadas em **servidores de aplicação** (application servers) como:
 
-Historicamente, aplicações Java precisavam ser implantadas em **servidores de aplicação**, como por exemplo:
+* Tomcat
+* WebLogic
+* WebSphere
+* JBoss
 
-* `Apache Tomcat`
-* `JBoss`
-* `WebLogic`
-* `WebSphere`
+Com o modelo de **executável autônomo do Spring Boot**, a aplicação pode ser executada diretamente com:
 
-Nesse modelo tradicional, era necessário empacotar a aplicação como um `.war` e implantá-la manualmente nesses servidores.
+```bash
+java -jar application.jar
+```
 
-Felizmente, com o surgimento do `Spring Boot`, esse processo foi amplamente simplificado. Hoje, na maioria dos cenários, basta executar o arquivo `.jar` gerado, pois ele já inclui um **servidor web embutido** (como `Tomcat`, `Jetty` ou `Undertow`).
+Isso elimina grande parte da complexidade que existia no deploy de aplicações Java tradicionais.
 
-Muitos desenvolvedores que trabalham há mais tempo com Java certamente tiveram experiência com servidores de aplicação tradicionais. No entanto, atualmente essa abordagem é cada vez menos comum no desenvolvimento moderno com Spring Boot.
+Nas próximas seções do curso serão abordados:
 
-Na próxima seção do curso, veremos funcionalidades equivalentes utilizando o **Spring Boot Gradle Plugin**.
-
-Após isso, avançaremos para o trabalho com **OpenAPI utilizando Spring Boot**, explorando como documentar e descrever APIs REST de forma padronizada.
+1. **Spring Boot Maven Plugin**
+2. **Spring Boot Gradle Plugin**
+3. **OpenAPI com Spring Boot**
