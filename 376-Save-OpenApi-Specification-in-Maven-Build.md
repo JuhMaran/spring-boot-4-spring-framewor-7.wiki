@@ -1,0 +1,1 @@
+Save OpenApi Specification in Maven Build
