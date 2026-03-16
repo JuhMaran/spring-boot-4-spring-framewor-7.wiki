@@ -1,1 +1,6 @@
-Section 40 OpenAPI with Spring Boot
+371. [Introduction](url)
+372. [Introduction to OpenApi](url)
+373. [OpenApi for Spring Bott Development](url)
+374. [Springdoc Maven Dependecies](url)
+375. [Springdoc Spring Security Configuration](url)
+376. [Save OpenApi Specification in Maven Build](url)
