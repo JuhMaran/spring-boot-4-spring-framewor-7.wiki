@@ -23,6 +23,6 @@
 ---
 
 * Assignment 34: [Implement Patch and Delete](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-34-Implement-Patch-and-Delete)
-* Assignment 35: [Complete v2 and v3 Route Configuration](url)
+* Assignment 35: [Complete v2 and v3 Route Configuration](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-35-Complete-v2-and-v3-Route-Configuration)
 
 
