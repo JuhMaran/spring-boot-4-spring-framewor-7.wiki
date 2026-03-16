@@ -137,5 +137,5 @@
 ## Quiz
 
 1. [Dependency Injection Quiz](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Quiz-01-Dependency-Injection)
-2. [text](url)
-3. [text](url)
+2. [RESTful Web Services Quiz](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/RESTful-Web-Services-Quiz)
+3. [Spring MVC REST Quiz](url)
