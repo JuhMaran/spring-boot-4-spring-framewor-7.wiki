@@ -52,7 +52,7 @@
 * [41- OpenAPI Validation with RestAssured](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-41-OpenAPI-Validation-with-RestAssured)
 * [42 - Introduction to Spring AI](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-42-Introduction-to-Spring-AI)
 * [43 - Spring RestClient](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-43-Spring-RestClient)
-* [44 - Spring Boot Actuator](url)
+* [44 - Spring Boot Actuator](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-44-Spring-Boot-Actuator)
 * [45 - Request Logging](url)
 * [46 - Caching Data with Spring Framework](url)
 * [47 - Spring Application Events for Auditing](url)
