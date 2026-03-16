@@ -14,33 +14,19 @@
 
 ```bash
 mvn clean package
-```
 
-```bash
 cd target
-```
 
-```bash
 ls
-```
 
-```bash
 ls -ltra
-```
 
-```bash
 unzip spring-7-rest-mvc-0.0.1-SNAPSHOT.jar -d jar
-```
 
-```bash
 java -jar spring-7-rest-mvc-0.0.1-SNAPSHOT.jar
-```
 
-```bash
 java -jar spring-7-rest-mvc-0.0.1-SNAPSHOT.jar --spring.profiles.active=localmysql
-```
 
-```bash
 ./mvnw spring-boot:run
 ```
 
