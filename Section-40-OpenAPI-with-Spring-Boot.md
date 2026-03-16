@@ -5,7 +5,25 @@
 375. [Springdoc Spring Security Configuration](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/375-Springdoc-Spring-Security-Configuration)
 376. [Save OpenApi Specification in Maven Build](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/376-Save-OpenApi-Specification-in-Maven-Build)
 
----
+## Endpoints da Documentação
+
+API Docs (JSON)
+
+```
+http://localhost:8081/v3/api-docs
+```
+
+API Docs (YAML)
+
+```
+http://localhost:8081/v3/api-docs.yaml
+```
+
+Swagger UI
+
+```
+http://localhost:8081/swagger-ui/index.html
+```
 
 ## Nota de Atualização
 
@@ -19,3 +37,9 @@ Desde **2025**, algumas funcionalidades do **Swagger Editor** passaram a ser pag
 * `Convert to JSON`
 
 Essas mudanças impactam principalmente o uso da ferramenta em ambientes gratuitos.
+
+## Links
+
+[https://springdoc.org/getting-started.html#getting-started](https://springdoc.org/getting-started.html#getting-started)
+
+[https://springdoc.org/#maven-plugin](https://springdoc.org/#maven-plugin)
