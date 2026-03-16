@@ -1,1 +1,6 @@
-Section 39 Spring Boot Gradle Plugin
+365. [Introduction](url)
+366. [Introduction to the Spring Boot Gradle Plugin](url)
+367. [The Gradle Build Lifecycle](url)
+368. [Gradle from the Command Line](url)
+369. [Running Spring Boot with Gradle](url)
+370. [Maven Build Info](url)
