@@ -5,6 +5,7 @@
 
 * [Using MongoDB Commands in a Docker Environment](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Technical-Guide:-Using-MongoDB-Commands-in-a-Docker-Environment)
 * [Spring MongoDB Config](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Spring-MongoDB-Config)
+* [Maven vs Gradle Performance in Spring Boot Projects](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Maven-vs-Gradle-Performance-in-Spring-Boot-Projects)
 
 ### Sections
 
