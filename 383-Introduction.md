@@ -1,0 +1,1 @@
+Como você pode ver, validar suas especificações de OpenAPI é muito fácil, especialmente com Rest Assured e o Atlassian Swagger Request Validator. E lembre-se: Swagger é o nome antigo do OpenAPI. Há alguns anos, o OpenAPI foi oficialmente renomeado de Swagger para OpenAPI, sendo este o nome preferido atualmente.
