@@ -16,3 +16,17 @@
 398. [Directing OpenAI to Respond with JSON](url)
 399. [Binding OpenAI Response with JSON Schema](url)
 400. [OpenAI Response Meta Data](url)
+
+---
+
+### Meu Ambiente
+
+* 32GB RAM
+* Windows 11
+* Java 25
+* Spring Framework 7
+* Spring Boot 4
+* JDK instalado
+* Maven 3.9.0
+* GitHub configurado
+* API Key do OpenAI gerada
