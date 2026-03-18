@@ -1,0 +1,1 @@
+Binding OpenAI Response with JSON Schema
