@@ -19,7 +19,7 @@
 
 ---
 
-### Tecnologias
+## Tecnologias
 
 - **Spring Framework 7**
 - **Spring Boot 4.0.3**
@@ -29,7 +29,39 @@
 
 ---
 
-### Meu Ambiente
+## Notas de Atualização (Versões Recentes)
+
+* `BeanOutputParser` foi descontinuado
+  → utilizar `BeanOutputConverter`
+
+* Atualização do Jackson:
+
+| Versão    | Import                  |
+| --------- | ----------------------- |
+| Jackson 2 | `com.fasterxml.jackson` |
+| Jackson 3 | `tools.jackson`         |
+
+* Mudanças relevantes:
+
+```java
+jsonNode.get("answer").asText(); // deprecated
+jsonNode.get("answer").asString(); // correto
+```
+
+* Exception atual:
+  * `JacksonException`
+
+### Versões atualizadas compatíveis
+
+* Spring Boot: `4.1.0-SNAPSHOT`
+* Spring AI: `2.0.0-M3`
+* Jackson: `3.1.0`
+
+Essas versões resolvem problemas de compatibilidade e vulnerabilidades presentes nas versões anteriores.
+
+---
+
+## Meu Ambiente
 
 * 32GB RAM
 * Windows 11
