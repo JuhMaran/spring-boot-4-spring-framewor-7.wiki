@@ -10,12 +10,12 @@
 392. [Add OpenAI Service](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/392-Add-OpenAI-Service)
 393. [Exploring LLM Capabilities](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/393-Exploring-LLM-Capabilities)
 394. [Create Spring MVC Controller](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/394-Create-Spring-MVC-Controller)
-395. [Test Controller with Postman](url)
-396. [Using Prompt Templates](url)
-397. [Directing OpenAI to format the Response](url)
-398. [Directing OpenAI to Respond with JSON](url)
-399. [Binding OpenAI Response with JSON Schema](url)
-400. [OpenAI Response Meta Data](url)
+395. [Test Controller with Postman](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/395-Test-Controller-with-Postman)
+396. [Using Prompt Templates](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/396-Using-Prompt-Templates)
+397. [Directing OpenAI to format the Response](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/397-Directing-OpenAI-to-format-the-Response)
+398. [Directing OpenAI to Respond with JSON](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/398-Directing-OpenAI-to-Respond-with-JSON)
+399. [Binding OpenAI Response with JSON Schema](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/399-Binding-OpenAI-Response-with-JSON-Schema)
+400. [OpenAI Response Meta Data](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/400-OpenAI-Response-Meta-Data)
 
 ---
 
