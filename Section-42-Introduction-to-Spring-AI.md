@@ -8,7 +8,7 @@
 390. [Create New Spring Boot Project](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/390-Create-New-Spring-Boot-Project)
 391. [Configure OpenAI API Keys](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/391-Configure-OpenAI-API-Keys)
 392. [Add OpenAI Service](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/392-Add-OpenAI-Service)
-393. [Exploring LLM Capabilities](url)
+393. [Exploring LLM Capabilities](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/393-Exploring-LLM-Capabilities)
 394. [Create Spring MVC Controller](url)
 395. [Test Controller with Postman](url)
 396. [Using Prompt Templates](url)
