@@ -7,7 +7,6 @@ Ao criar o projeto:
 * Definimos o nome do projeto como `ai-intro`
 * Utilizamos **Maven** como gerenciador de build
 * Selecionamos **Java 21**
-
   * Embora versões mais recentes possam estar disponíveis, recomenda-se utilizar versões **LTS** para evitar problemas de compatibilidade com bibliotecas ainda não atualizadas
 
 Em seguida:
@@ -30,7 +29,6 @@ Após a criação do projeto:
 
 * É realizada uma limpeza inicial (remoção de arquivos desnecessários)
 * O projeto contém:
-
   * Classe principal
   * `application.properties`
   * Classe de teste básica
