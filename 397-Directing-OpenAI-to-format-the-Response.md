@@ -1,0 +1,1 @@
+Directing OpenAI to format the Response
