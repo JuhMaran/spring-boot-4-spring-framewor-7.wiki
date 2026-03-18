@@ -1,5 +1,5 @@
-<h1 align="center">Juliane Maran</h1>
+<h1 style="text-align: center;">Juliane Maran</h1>
 
-<p align="center">
-  Software Engineer • Software Developer • Integration Architect
+<p style="text-align: center;">
+  Software Architecture & Development
 </p>
