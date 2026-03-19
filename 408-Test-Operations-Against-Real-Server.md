@@ -4,14 +4,16 @@ Nesta aula, validamos a implementação contra um ambiente real.
 
 Fluxo das requisições:
 
-```
-spring-7-restclient (8888)
-    ↓
-spring-7-gateway (8080)
-    ↓
-spring-7-auth-server (9000)
-    ↓
-spring-7-rest-mvc (8081)
+```mermaid
+flowchart TD
+    A["spring-7-restclient (8888)"]
+    B["spring-7-gateway (8080)"]
+    C["spring-7-auth-server (9000)"]
+    D["spring-7-rest-mvc (8081)"]
+
+    A --> B
+    B --> C
+    B --> D
 ```
 
 ### Componentes necessários
