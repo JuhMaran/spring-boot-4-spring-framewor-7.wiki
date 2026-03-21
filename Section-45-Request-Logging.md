@@ -8,5 +8,5 @@
 
 ---
 
-39. [Assignment 39 - Add Logbok to Remaining Projects](url)
-40. [Assignment 40 - Add Logbok to Spring RestClient](url)
+39. [Assignment 39 - Add Logbok to Remaining Projects](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-39)
+40. [Assignment 40 - Add Logbok to Spring RestClient](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-40)
