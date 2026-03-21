@@ -114,7 +114,7 @@
 36. [Assignment 36](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-36-Binding-City-with-Info)
 37. [Assignment 37](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-37)
 38. [Assignment 38](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-38)
-39. [Assignment 39](url)
+39. [Assignment 39](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-39)
 40. [Assignment 40](url)
 41. [Assignment 41](url)
 42. [Assignment 42](url)
