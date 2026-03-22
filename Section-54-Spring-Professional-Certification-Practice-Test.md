@@ -1,6 +1,6 @@
 ## 503. Spring Professional Certification
 
-Spring Professional Certification is a certification offered by Broadcom, the parent company of VMWare which develops the Spring Framework. The exam is 60 questions and covers a broad range of topics about the Spring Framework. You can learn more about the [[certification here](https://www.broadcom.com/support/education/vmware/certification/spring-certified-pro)](https://www.broadcom.com/support/education/vmware/certification/spring-certified-pro).
+Spring Professional Certification is a certification offered by Broadcom, the parent company of VMWare which develops the Spring Framework. The exam is 60 questions and covers a broad range of topics about the Spring Framework. You can learn more about the [certification here](https://www.broadcom.com/support/education/vmware/certification/spring-certified-pro).
 
 Should you take it? If you do not have a lot of work experience, it can be helpful. But if you have established a career as a developer, you might not see a lot of benefit from it.
 
