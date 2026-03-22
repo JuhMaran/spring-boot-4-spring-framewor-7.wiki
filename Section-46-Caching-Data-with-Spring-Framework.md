@@ -8,5 +8,5 @@
 
 ### Assignment
 
-41. [Assignment 41: Configure Customer Cache](url)
+41. [Assignment 41: Configure Customer Cache](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-41)
 42. [Assignment 42: Add Cache Eviction to Customer](url)
