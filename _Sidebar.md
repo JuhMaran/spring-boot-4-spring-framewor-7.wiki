@@ -117,7 +117,7 @@
 39. [Assignment 39](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-39)
 40. [Assignment 40](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-40)
 41. [Assignment 41](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-41)
-42. [Assignment 42](url)
+42. [Assignment 42](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-42)
 43. [Assignment 43](url)
 44. [Assignment 44](url)
 45. [Assignment 45](url)
