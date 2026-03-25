@@ -39,4 +39,4 @@ Antes de avançarmos para plataformas de orquestração como Docker Compose e Ku
 
 ### Assignment
 
-45. [Assignment 45: Build Docker Images](url)
+45. [Assignment 45: Build Docker Images](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-45)
