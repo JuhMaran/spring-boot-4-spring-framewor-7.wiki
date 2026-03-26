@@ -7,5 +7,5 @@
 
 ### Assignment
 
-46. [Assignment 46: Add Mongo to Docker File](url)
+46. [Assignment 46: Add Mongo to Docker File](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-46)
 47. [Assignment 47: Add Reactive and Reactive Mongo to Compose File](url)
