@@ -1,0 +1,1 @@
+Add Auth Server and RestMVC to Compose File
