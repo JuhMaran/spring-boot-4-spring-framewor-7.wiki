@@ -14,8 +14,6 @@ Esse site permite:
 * definir configurações
 * baixar um projeto pronto.
 
----
-
 ### Configurações do Projeto
 
 Selecionaremos:
@@ -25,8 +23,6 @@ Selecionaremos:
 * **Spring Boot:** 4.x ou superior
 * **Packaging:** Jar
 * **Java:** 25
-
----
 
 ### Dependências
 
@@ -43,8 +39,6 @@ Essas dependências incluirão automaticamente:
 * dependência do H2
 * dependências de testes
 
----
-
 ### Spring Boot Maven Plugin
 
 O projeto também inclui o:
@@ -55,8 +49,6 @@ spring-boot-maven-plugin
 
 Ele será responsável por gerar um **fat jar** contendo todas as dependências da aplicação.
 
----
-
 ### Gerando o Projeto
 
 Após configurar:
@@ -65,7 +57,5 @@ Após configurar:
 2. Baixe o arquivo **ZIP**
 3. Extraia no diretório de trabalho
 4. Abra o projeto em sua IDE (por exemplo, **IntelliJ IDEA**)
-
----
 
 A partir desse ponto, começaremos a **evoluir esse projeto ao longo do curso**, adicionando cada componente da aplicação até termos uma **aplicação web completa com Spring Boot**.
