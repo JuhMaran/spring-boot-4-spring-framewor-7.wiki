@@ -7,8 +7,6 @@ Agora temos duas entidades:
 
 Mas ainda não existe relacionamento entre elas.
 
----
-
 ## Tipo de relacionamento
 
 Neste exemplo utilizaremos um relacionamento:
@@ -21,8 +19,6 @@ Porque:
 
 * Um **autor pode escrever vários livros**
 * Um **livro pode ter vários autores**
-
----
 
 ## Mapeamento na entidade Author
 
@@ -37,8 +33,6 @@ Usamos `Set` ao invés de `List` porque:
 * `Set` não permite duplicação
 * cada relacionamento deve ser único
 
----
-
 ## Mapeamento JPA
 
 Adicionamos:
@@ -48,8 +42,6 @@ Adicionamos:
 ```
 
 Isso indica que o relacionamento será **controlado pelo lado Book**.
-
----
 
 ## Mapeamento na entidade Book
 
@@ -69,8 +61,6 @@ E adicionamos:
     inverseJoinColumns = @JoinColumn(name = "author_id")
 )
 ```
-
----
 
 ## Join Table
 
