@@ -8,5 +8,5 @@
 
 ### Assignment
 
-54. [Assignment 54: Assignment - Add Payment to Order](url)
-55. [Assignment 55: Assignment - Add Status to Beer Order Line](url)
+54. [Assignment 54: Assignment - Add Payment to Order](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-54)
+55. [Assignment 55: Assignment - Add Status to Beer Order Line](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-55)
