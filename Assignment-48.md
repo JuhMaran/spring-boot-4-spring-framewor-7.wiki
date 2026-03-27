@@ -1,32 +1,47 @@
-[**🇺🇸 English Version]**
+[**🇺🇸 Versão em Inglês**]
 
-*xxxx*
+*Add MySQL*
 
-### **Assignment instructions**
+### Assignment instructions
 
-**XXXX**
-
-- XXXX
+- Add Deployment for MySQL
+    - Add necessary Env Variables
+- Create Service for MySQL
+- `docker run --name mysql -d -e MYSQL_USER=restadmin -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=restdb -e MYSQL_ROOT_PASSWORD=password mysql:8`
 
 ### **Questions for this assignment**
 
-**[inserir a pergunta em EN]**
+**What does K8s mean?**
 
-**Answer:** [inserir minha resposta em EN]
+**Instructor Example:** K8s is a common abbreviation for Kubernetes. K<eight letters>s.
 
-**Instructor:** [inserir resposta do instrutor em EN]
-
----
+- **Answer:** K8s is the abbreviation for Kubernetes. K<eight letters>s.
+- **Instructor:** K8s is a common abbreviation for Kubernetes. K<eight letters>s.
 
 [🇧🇷 Versão em Português]
 
-### Instruções da Atividade
+### Instruções da atividade
 
-**XXXX**
+- Adicionar um **Deployment** para o MySQL
+    - Adicionar as variáveis de ambiente necessárias
+- Criar um **Service** para o MySQL
+- `docker run --name mysql -d -e MYSQL_USER=restadmin -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=restdb -e MYSQL_ROOT_PASSWORD=password mysql:8`
 
-- XXXX
+### Perguntas desta atividade
 
-**[inserir a pergunta em PT]**
+**O que significa K8s?**
 
-- **Resposta:** [inserir minha resposta em PT]
-- **Instrutor:** [inserir resposta do instrutor em PT]
+- Resposta: K8s é a abreviação para Kubernetes. K<oito letras>s.
+- Instrutor: K8s é uma abreviação comum para Kubernetes. K<oito letras>s.
+
+### Resolução da Atividade
+
+```powershell
+kubectl create deployment mysql --image=mysql:latest --dry-run=client -o yaml > mysql-deployment.yaml
+kubectl create service clusterip mysql --tcp=3606:3606 --dry-run=client -o yaml > mysql-service.yaml
+
+kubectl apply -f mysql-deployment.yaml
+kubectl apply -f mysql-service.yaml
+
+kubectl get all
+```
