@@ -8,8 +8,6 @@ O projeto atual é:
 spring-6-webapp
 ```
 
----
-
 ## Uso de branches
 
 Cada aula possui sua própria **branch**.
@@ -29,8 +27,6 @@ O fluxo é:
 
 Assim é possível ver **exatamente o que mudou em cada aula**.
 
----
-
 ## Visualizando mudanças
 
 No GitHub é possível visualizar:
@@ -41,8 +37,6 @@ No GitHub é possível visualizar:
 
 Isso ajuda muito quando o aluno perde alguma alteração durante a aula.
 
----
-
 ## Download do código
 
 Mesmo sem conhecimento de Git, é possível:
@@ -50,8 +44,6 @@ Mesmo sem conhecimento de Git, é possível:
 1. Abrir uma branch
 2. Clicar em **Code**
 3. Selecionar **Download ZIP**
-
----
 
 ## Atualizações do código
 
