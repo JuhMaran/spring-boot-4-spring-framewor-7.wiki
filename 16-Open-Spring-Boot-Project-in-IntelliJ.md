@@ -17,8 +17,6 @@ O IntelliJ detectará automaticamente o arquivo **pom.xml** e reconhecerá que s
 
 Durante esse processo, o IntelliJ também detecta o **Maven Wrapper**, garantindo que o projeto possa ser compilado mesmo sem uma instalação local do Maven.
 
----
-
 ### Arquivos no GitHub
 
 Os arquivos aparecem em vermelho no IntelliJ porque ainda **não foram commitados no repositório Git**.
@@ -28,8 +26,6 @@ O código do curso será disponibilizado no GitHub para referência:
 * [https://github.com/springframeworkguru/spring-7-webapp](https://github.com/springframeworkguru/spring-7-webapp)
 
 Nos recursos da aula haverá um link direto para o repositório.
-
----
 
 ### Estrutura padrão de diretórios Maven
 
@@ -75,8 +71,6 @@ Contém **classes de testes unitários**.
 
 Recursos utilizados durante testes.
 
----
-
 ### Arquivo pom.xml
 
 O arquivo **pom.xml** contém:
@@ -92,8 +86,6 @@ spring-boot-starter-parent
 ```
 
 Isso permite usar **curated dependencies**, definidas pela equipe do Spring.
-
----
 
 ### Dependências do projeto
 
@@ -116,8 +108,6 @@ Antes do Spring Boot, o desenvolvedor precisava **gerenciar manualmente todas es
 
 Com Spring Boot, basta adicionar o **starter**, que traz o conjunto correto de bibliotecas e versões compatíveis.
 
----
-
 ### Dependências de testes
 
 O projeto também inclui automaticamente:
@@ -135,8 +125,6 @@ Esse starter inclui:
 
 Isso fornece um ambiente completo para **testes unitários e de integração**.
 
----
-
 ### Classe principal da aplicação
 
 O projeto inclui uma **classe principal**, que será o ponto de entrada da aplicação Spring Boot.
@@ -153,8 +141,6 @@ Ela inicializa:
 * a auto-configuração
 * o servidor web embutido
 
----
-
 ### Teste padrão
 
 O projeto também inclui um teste simples anotado com:
@@ -166,8 +152,6 @@ O projeto também inclui um teste simples anotado com:
 Esse teste apenas verifica se **a aplicação consegue iniciar corretamente**.
 
 Se houver algum erro de configuração, o teste falhará.
-
----
 
 ### Diretórios ausentes no GitHub
 
