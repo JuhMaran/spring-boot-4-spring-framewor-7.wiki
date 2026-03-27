@@ -1,4 +1,112 @@
-## Seção 02: Construindo uma Aplicação Web com Spring Boot
+# Resumo Estruturado: Building a Spring Boot Web App
+
+## 1. Objetivo da Seção
+
+Esta seção tem como foco:
+* Introduzir o uso prático do **Spring Boot**
+* Construir uma **aplicação web simples**
+* Apresentar conceitos fundamentais que serão aprofundados posteriormente.
+
+### Conceitos-Chave
+
+* Desenvolvimento **hands-on**
+* Uso de **Spring MVC**
+* Rendrização de **template engine (Thymeleaf)**
+* Preparação para:
+   * Dependency Injection (DI)
+   * APIs REST
+   * Lombok
+
+## 2. Spring Framework - Fundamentos
+
+### Definição
+
+O **Spring Framework** é um framework Java para desenvolvimento e apliações **enterprise-grade**, ou seja:
+
+* Escaláveis
+* Confiáveis
+* Utilizadas em ambientes corporativows
+
+### Principais Características
+
+* Amplamente adotado (bancos, varejo, fintechs)
+* Base para aplicações modernas:
+   * Monólitos
+   * Microservices
+
+## 3. Evolução do Spring
+
+### Linha do Tempo Simplificada
+
+```mermaid
+timeline
+    2003 : Criação por Rod Johnson
+    2004 : Lançamento oficial
+    2007 : Spring 2.5 (Annotations)
+    2009 : Spring 3.0 (Java Config)
+    2014 : Spring Boot 1.0
+    2022 : Spring 6 + Boot 3
+```
+
+### Motivação Original
+
+Problemas do J2EE:
+* Complexidade excessiva
+* Uso intenso de XML ("XML Hell")
+
+Solução proposta pelo Spring:
+* Uso de **POJOs**
+* Redução de configuração
+* Simplicidade
+
+## 4. Spring Framework vs Spring Boot
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 11. [Introduction to Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/11-Introduction-to-Building-a-Spring-Boot-Web-App)
 12. [Introduction to Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/12-Introduction-to-Spring-Boot)
