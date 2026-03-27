@@ -8,8 +8,6 @@ Criamos um pacote:
 repositories
 ```
 
----
-
 ## AuthorRepository
 
 Criamos uma interface:
@@ -18,8 +16,6 @@ Criamos uma interface:
 public interface AuthorRepository extends CrudRepository<Author, Long> {
 }
 ```
-
----
 
 ## CrudRepository
 
@@ -35,8 +31,6 @@ delete()
 deleteAll()
 ```
 
----
-
 ## Uso de Generics
 
 `CrudRepository<T, ID>`
@@ -50,8 +44,6 @@ Exemplo:
 CrudRepository<Author, Long>
 ```
 
----
-
 ## BookRepository
 
 Da mesma forma:
@@ -60,8 +52,6 @@ Da mesma forma:
 public interface BookRepository extends CrudRepository<Book, Long> {
 }
 ```
-
----
 
 ## Implementação automática
 
