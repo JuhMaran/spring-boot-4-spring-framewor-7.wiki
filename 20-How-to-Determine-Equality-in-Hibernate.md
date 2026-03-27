@@ -9,8 +9,6 @@ hashCode()
 
 Isso é importante porque o **Hibernate usa esses métodos internamente** para comparar entidades.
 
----
-
 ## Estratégias de comparação
 
 Existem duas abordagens comuns:
@@ -30,8 +28,6 @@ Ou seja:
 
 Se duas entidades possuem o **mesmo ID**, elas são consideradas iguais.
 
----
-
 ## Gerando equals e hashCode no IntelliJ
 
 No IntelliJ:
@@ -45,8 +41,6 @@ Selecionamos apenas o campo:
 ```
 id
 ```
-
----
 
 ## Implementando toString()
 
