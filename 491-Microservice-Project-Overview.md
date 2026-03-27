@@ -38,38 +38,38 @@ flowchart LR
 
 ```mermaid
 sequenceDiagram
-    actor Actor
+    actor Client
     participant RestMVC
     participant Kafka
     participant IceColdProcessor
     participant ColdProcessor
     participant CoolProcessor
 
-    Actor ->> RestMVC: Place Order
-    Actor ->> RestMVC: Pay for Order
+    Client->>RestMVC: Place Order
+    Client->>RestMVC: Pay for Order
 
-    RestMVC ->> RestMVC: Event
-    RestMVC ->> Kafka: Order Placed
+    RestMVC->>RestMVC: Event
+    RestMVC->>Kafka: Order Placed
 
-    Kafka -->> RestMVC: Order Placed
-    RestMVC ->> Kafka: Drink Order
+    Kafka-->>RestMVC: Order Placed
+    RestMVC->>Kafka: Drink Order
 
-    RestMVC ->> Kafka: Drink Order Ice Cold
-    RestMVC ->> Kafka: Drink Order Cool
-    RestMVC ->> Kafka: Drink Order Cold
+    RestMVC->>Kafka: Drink Order Ice Cold
+    RestMVC->>Kafka: Drink Order Cool
+    RestMVC->>Kafka: Drink Order Cold
 
-    Kafka ->> IceColdProcessor: Drink Order Ice Cold
-    IceColdProcessor -->> Kafka: Drink Prepared
+    Kafka->>IceColdProcessor: Drink Order Ice Cold
+    IceColdProcessor-->>Kafka: Drink Prepared
 
-    Kafka ->> ColdProcessor: Drink Order Cold
-    ColdProcessor -->> Kafka: Drink Prepared
+    Kafka->>ColdProcessor: Drink Order Cold
+    ColdProcessor-->>Kafka: Drink Prepared
 
-    Kafka ->> CoolProcessor: Drink Order Cool
-    CoolProcessor -->> Kafka: Drink Prepared
+    Kafka->>CoolProcessor: Drink Order Cool
+    CoolProcessor-->>Kafka: Drink Prepared
 
-    Kafka -->> RestMVC: Drink Prepared
-    Kafka -->> RestMVC: Drink Prepared
-    Kafka -->> RestMVC: Drink Prepared
+    Kafka-->>RestMVC: Drink Prepared
+    Kafka-->>RestMVC: Drink Prepared
+    Kafka-->>RestMVC: Drink Prepared
 ```
 
 ### Próximos Passos
