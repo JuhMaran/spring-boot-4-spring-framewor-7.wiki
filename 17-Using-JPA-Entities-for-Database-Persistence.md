@@ -8,8 +8,6 @@ Utilizaremos:
 
 Nesta seção avançaremos rapidamente. Mais adiante no curso, voltaremos ao JPA com muito mais profundidade.
 
----
-
 ## Criando o pacote domain
 
 Primeiro criamos um pacote chamado:
@@ -20,16 +18,12 @@ domain
 
 Esse pacote normalmente contém as **JPA entities da aplicação**.
 
----
-
 ## Criando as entidades
 
 Criaremos duas entidades clássicas usadas em exemplos de programação orientada a objetos:
 
 * `Author`
 * `Book`
-
----
 
 ### Classe Author
 
@@ -47,8 +41,6 @@ private Long id;
 ```
 
 Esse campo será usado como **chave primária no banco de dados**.
-
----
 
 ### Annotation `@Entity`
 
@@ -70,8 +62,6 @@ Define o campo que será a **chave primária**.
 @Id
 ```
 
----
-
 ### Annotation `@GeneratedValue`
 
 Define que o ID será **gerado automaticamente pelo banco**.
@@ -79,8 +69,6 @@ Define que o ID será **gerado automaticamente pelo banco**.
 ```java
 @GeneratedValue(strategy = GenerationType.AUTO)
 ```
-
----
 
 ### Classe Book
 
@@ -99,8 +87,6 @@ Também terá:
 private Long id;
 ```
 
----
-
 ### Getters e Setters
 
 Como os campos são privados, precisamos gerar:
@@ -109,8 +95,6 @@ Como os campos são privados, precisamos gerar:
 * setters
 
 Esses métodos permitem que frameworks como **Hibernate** manipulem os dados da entidade.
-
----
 
 ### Resultado
 
