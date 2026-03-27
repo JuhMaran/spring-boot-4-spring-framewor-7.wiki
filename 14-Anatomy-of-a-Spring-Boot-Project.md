@@ -6,8 +6,6 @@ Esse layout acabou se tornando **padrão da indústria para projetos Java**.
 
 Também é utilizado por ferramentas como **Gradle**.
 
----
-
 ### Estrutura do Projeto
 
 Na raiz do projeto encontramos:
@@ -19,8 +17,6 @@ src
 target
 ```
 
----
-
 ### pom.xml
 
 Arquivo principal do Maven.
@@ -31,21 +27,15 @@ Contém:
 * dependências
 * plugins de build
 
----
-
 ### README.md
 
 Arquivo Markdown com informações do projeto.
 
 Quando o projeto está no **GitHub**, ele aparece na página principal do repositório.
 
----
-
 ### target
 
 Diretório onde o Maven coloca os **artefatos gerados no build**.
-
----
 
 ### src
 
@@ -63,13 +53,9 @@ src
      └─ resources
 ```
 
----
-
 ### main/java
 
 Código fonte da aplicação.
-
----
 
 ### main/resources
 
@@ -79,19 +65,13 @@ Arquivos não Java:
 * imagens
 * templates
 
----
-
 ### test/java
 
 Testes unitários.
 
----
-
 ### test/resources
 
 Recursos usados durante testes.
-
----
 
 ### Arquivos Específicos do Spring Boot
 
@@ -111,8 +91,6 @@ application.yml
 
 Eles definem **configurações da aplicação**.
 
----
-
 ### Diretórios Especiais
 
 ```text
@@ -120,8 +98,6 @@ static
 templates
 db/migration
 ```
-
----
 
 #### static
 
@@ -133,19 +109,13 @@ Arquivos estáticos:
 
 Servidos automaticamente pelo Spring Boot.
 
----
-
 #### templates
 
 Arquivos de **templates HTML** usados pelo **Thymeleaf**.
 
----
-
 #### db/migration
 
 Scripts de **migração de banco de dados**.
-
----
 
 ### Classe Principal da Aplicação
 
@@ -163,8 +133,6 @@ O método `main()` inicia a aplicação:
 SpringApplication.run(...)
 ```
 
----
-
 ### Component Scan
 
 O Spring Boot realiza **component scanning**:
@@ -173,8 +141,6 @@ O Spring Boot realiza **component scanning**:
 * e em **todos os subpacotes**
 
 Se componentes estiverem fora dessa hierarquia, **não serão detectados automaticamente**.
-
----
 
 ### Teste Padrão
 
@@ -185,8 +151,6 @@ Projetos criados com **Spring Initializer** incluem um teste simples:
 ```
 
 Esse teste apenas verifica se **a aplicação inicia sem erros**.
-
----
 
 ### Organização de Pacotes
 
@@ -207,8 +171,6 @@ authserver
 ```
 
 Isso facilita a navegação no projeto.
-
----
 
 ### Maven Wrapper
 
