@@ -173,6 +173,178 @@ Formato:
 /findAllByBeerStyle
 ```
 
+### Buscar por UPC
+
+```
+/findByUpc
+````
+
+## 📦 Exemplo
+
+```bash
+curl /api/v1/beer/search/findByUpc?upc=0631234200036
+````
+
+## ⚙️ Implementação
+
+```java
+Page<Beer> findAllByBeerStyle(BeerStyleEnum beerStyle, Pageable pageable);
+```
+
+➡️ Spring gera automaticamente o endpoint.
+
+# 🔄 Operações HTTP
+
+## 🟢 CREATE
+
+```http
+POST /api/v1/beer
+````
+
+## 🔵 READ
+
+```http
+GET /api/v1/beer
+```
+
+## 🟡 UPDATE
+
+```http
+PUT /api/v1/beer/{id}
+PATCH /api/v1/beer/{id}
+```
+
+## 🔴 DELETE
+
+```http
+DELETE /api/v1/beer/{id}
+```
+
+## ⚠️ Observação
+
+* Não há Controllers
+* Tudo é exposto automaticamente
+
+# 🏷️ ETag e Versionamento
+
+## 📌 @Version
+
+```java
+@Version
+private Long version;
+```
+
+## 🔐 ETag Header
+
+O Spring usa o campo `version` para gerar o **ETag**.
+
+## 📡 Exemplo
+
+```
+ETag: "1"
+```
+
+## 🔄 Controle de concorrência
+
+### Atualização segura:
+
+```http
+If-Match: "1"
+```
+
+## ❗ Benefício
+
+Evita sobrescrita de dados simultâneos.
+
+# 📘 API Profile
+
+## 📌 Endpoint
+
+```
+/profile
+```
+
+## 🎯 Função
+
+Descreve:
+
+- Estrutura da API
+- Entidades
+- Metadados
+
+## 📡 Exemplo
+
+```
+/profile/beers
+```
+
+## 🧠 Uso
+
+- Documentação automática
+- Integração com ferramentas
+
+# ⚡ Bootstrap de Dados
+
+## 📌 Classe
+
+BeerLoader
+
+## 🎯 Objetivo
+
+Popular o banco automaticamente ao iniciar a aplicação.
+
+## ⚙️ Implementação
+
+```java
+@Component
+public class BeerLoader implements CommandLineRunner
+```
+
+## 🔁 Execução
+
+* Executa no startup
+* Insere registros se banco estiver vazio
+
+## 📊 Resultado
+
+* 30 registros de cerveja
+
+# 🚀 Melhorias Futuras
+
+## 📦 API
+
+- [ ] Adicionar Swagger (OpenAPI)
+- [ ] Criar DTOs
+- [ ] Implementar validações avançadas
+
+## 🧪 Testes
+
+- [ ] Testes unitários
+- [ ] Testes de integração
+
+## 🔐 Segurança
+
+- [ ] Spring Security
+- [ ] Autenticação JWT
+
+## 📊 Observabilidade
+
+- [ ] Logs estruturados
+- [ ] Métricas com Actuator
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
