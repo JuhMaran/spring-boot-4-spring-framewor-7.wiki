@@ -143,6 +143,19 @@ Principais projetos:
 
 ```mermaid
 flowchart TD
+    Browser --> Tomcat
+    Tomcat --> Controller
+    Controller --> Service
+    Service --> Repository
+    Repository --> Hibernate
+    Hibernate --> JDBC
+    JDBC --> H2[(H2 Database)]
+```
+
+### Fluxo de Resposta
+
+```mermaid
+flowchart TD
     DB[(Database)] --> Repository
     Repository --> Service
     Service --> Controller
@@ -150,45 +163,258 @@ flowchart TD
     Thymeleaf --> Browser
 ```
 
+### Pontos Importantes
 
+* Porta padrão: **8080**
+* Servidor embutido: **Tomcat**
+* HTML gerado via **Thymeleaf**
+* SQL gerado automaticamente pelo **Hibernate**
 
+### Pegadinhas
 
+* Desenvolvedor **não escreve SQL diretamente**.
+* O fluxo envolve múltiplas camadas (não é direto controller -> DB)
 
+## 9. Estrutura de Camadas (Layered Architecture)
 
+| Camada     | Responsabilidade        |
+| ---------- | ----------------------- |
+| Controller | Recebe requisições HTTP |
+| Service    | Regras de negócio       |
+| Repository | Acesso a dados          |
+| Domain     | Entidades               |
 
+### Boa Prática
 
+* Service como **interface + implementação**.
+* Facilita:
+   * Testes
+   * Dependency Injection
 
+## 10. Estrutura de Projeto (Maven)
 
+### Estrutura padrão
 
+```text
+src
+ ├─ main
+ │   ├─ java
+ │   └─ resources
+ └─ test
+     ├─ java
+     └─ resources
+```
 
+### Diretórios Importantes
 
+* `main/java`: código fonte
+* `main/resources`: configurações e templates
+* `test`: testes
 
+### Diretórios Especiais do Spring Boot
 
+* `static`: CSS, JS, imagens
+* `templates`: HTML (Thymeleaf)
+* `db/migration`: scripts de banco
 
+### Arquivos Importantes
 
+* `pom.xml`: dependências e build
+* `application.properties` ou `application.yaml`: configuração
+* `@SpringBootApplication`: ponto de entrada
 
+### Pegadinha Comum
 
+* Component Scan:
+   * Funciona apenas no pacote principal e subpacotes
+   * Classes fora disso **não são detectdas**
 
+## 11. Criação do Projeto - Spring Initializer
 
+### Ferramenta
 
+* [start.spring.io](https://start.spring.io/)
 
+### Configuração Usada
 
+* Maven
+* Java 25
+* Spring Boot 4+
+* Jar
 
+### Dependências
 
+* Spring Web
+* Spring Data JPA
+* H2 Database
 
+### Conceito Importante
 
+**Starter = conjunto de dependências prontas**.
 
+Antes do Spring Boot:  
+* Configuração manual Complexa
 
+Depois:  
+* Apenas adicionar starter
 
+## 12. JPA - Entidades
 
+### Definição
 
+JPA é a especificação para persistência de dados em Java.
 
+### Exemplo de Entidades
 
+* `Author`
+* `Book`
 
+### Anotações Principais
 
+| Annotation        | Função                   |
+| ----------------- | ------------------------ |
+| `@Entity`         | Define entidade          |
+| `@Id`             | Chave primária           |
+| `@GeneratedValue` | Geração automática do ID |
 
+### Requisitos
 
+* POJOs
+* Getters e Setters
 
+## 13. Relacionamentos JPA
+
+### Tipo Utilizado
+
+```java
+@ManyToMany
+```
+
+### Justificativa
+
+* Um autor -> vários livros
+* Um livro -> vários autores
+
+### Estrutura do Relacionamento
+
+```mermaid
+erDiagram
+    AUTHOR ||--o{ AUTHOR_BOOK : relates
+    BOOK ||--o{ AUTHOR_BOOK : relates
+```
+
+### Join Table
+
+* Nome: `author_book`
+* Colunas:
+   * `author_id`
+   * `book_id`
+
+### Pegadinhas
+
+* Uso de `Set` ao invés de `List`
+   * Evita duplicação
+* Lado dono do relacionamento importa (`mappedBy`)
+
+## 14. Equals e HashCode em Entidades
+
+### Importância
+
+* Usado internamente pelo Hibernate
+* Impacta comportamento em coleções
+
+### Estratégia Adotada
+
+* Comparação pelo **ID**
+
+```text
+Mesmo ID -> entidades iguais
+```
+
+### Boas Práticas
+
+* Implementar:
+   * `equals()`
+   * `hashCode()`
+   * `toString()`
+
+### Pegadinha
+
+* Comparar todas as propriedades pode gerar inconsistências
+
+## 15. Spring Data Repositories
+
+### Definição
+
+Interfaces para acesso a dados com implementação automática.
+
+### Exemplo
+
+```java
+CrudRepository<Author, Long>
+```
+
+### Métodos disponíveis
+
+* `save()`
+* `findById()`
+* `findAll()`
+* `delete()`
+* `count()`
+
+### Conceitos Importantes
+
+* Uso de **Generics**
+* Implementação gerada em runtime
+* Registrados como **Spring Beans**
+
+### Pegadinha
+
+* Não implementar manualmente o repositório.
+* O Spring Data faz isso automaticamente.
+
+## 16. Fluxo Geral da Aplicação
+
+```mermaid
+flowchart TD
+    A[Browser] --> B[Tomcat]
+    B --> C[Spring Boot]
+    C --> D[Controller]
+    D --> E[Service]
+    E --> F[Repository]
+    F --> G[Hibernate]
+    G --> H[Database]
+```
+
+## 17. Resumo Final
+
+### O que você deve saber para entrevistas
+
+* Diferença entre **Spring vs Spring Boot**
+* Conceito de **Auto Configuration**
+* Arquitetura em **camadas**
+* Funcionamento do **Spring MVC**
+* Papel do **Hibernate e JPA**
+* Uso de **Repositories**
+* Estrutura padrão de projetos **Maven**
+
+### Pontos críticos (alto valor)
+
+* Spring Boot = **produtividade**
+* Hibernate = **abstração de SQL**
+* JPA = **padrão de persistência**
+* Starter Dependencies = **simplificação**
+* Auto-configuração = **menos código**
+
+### Erros comuns
+
+* Confundir Spring com Spring Boot
+* Escrever SQL manual sem necessidade
+* Ignorar `equals()` e `hashCode()`
+* Colocar classes fora do component scan
+* Tentar implementar repositórios manualmente
+
+<br><br><br><br><br>
 
 11. [Introduction to Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/11-Introduction-to-Building-a-Spring-Boot-Web-App)
 12. [Introduction to Spring Boot](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/12-Introduction-to-Spring-Boot)
