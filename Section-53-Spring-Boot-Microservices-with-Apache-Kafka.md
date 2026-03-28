@@ -12,5 +12,5 @@
 
 ### Assignment
 
-56. [Assignment 56: Implement Spring Boot Kafka Microservices](url)
-57. [Assignment 57: Process Drink Prepared Event Message from Kafka](url)
+56. [Assignment 56: Implement Spring Boot Kafka Microservices](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-56)
+57. [Assignment 57: Process Drink Prepared Event Message from Kafka](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Assignment-57)
