@@ -1,4 +1,4 @@
-# Resumo Estruturado: Building a Spring Boot Web App
+# Resumo - Building a Spring Boot Web App
 
 ## 1. Objetivo da Seção
 
@@ -61,12 +61,94 @@ Solução proposta pelo Spring:
 
 ## 4. Spring Framework vs Spring Boot
 
+| Aspecto      | Spring Framework         | Spring Boot              |
+| ------------ | ------------------------ | ------------------------ |
+| Natureza     | Framework base           | Camada de automação      |
+| Função       | Fornece bibliotecas      | Simplifica uso do Spring |
+| Configuração | Manual (ou mais verbosa) | Auto-configuração        |
+| Dependência  | Independente             | Depende do Spring        |
 
+### Insight importante (pegadinha comum)
 
+* É possível usar **Spring sem Spring Boot**
+* NÃO é possível usar **Spring Boot sem Spring Framework**
 
+## 5. Arquitetura do Spring Framework
 
+### Principais Módulos
 
+* **Core Container**
+   * Beans
+   * Application Context
+   * SpEL
+* **Data Access**
+   * JDBC 
+   * ORM
+   * Transações
+* **Web**
+   * MVC
+   * WebFlux
+* **Outros**
+   * AOP
+   * Messaging
+   * Tests
 
+## 6. Recursos do Spring Boot
+
+### 6.1 Starter Dependencies
+
+* Dependencias pré-configuradas
+* Evitam configuração manual extensa
+
+Exemplo:
+* `spring-boot-starter-web`
+
+### 6.2 Auto Configuration
+
+* Configuração automática baseada no classpath
+
+Exemplo:
+* H2 no classpath → banco em memória configurado automaticamente
+
+### 6.3 Externalized Configuration
+
+Configuração via:
+* `application.properties`
+* `application.yaml`
+* Variáveis de Ambiente
+
+### 6.4 Outros recursos
+
+* Logging automático
+* Métricas
+* Health checks
+* Mensagens de erro detalhadas
+
+## 7. Ecossitema Spring
+
+Principais projetos:
+
+| Projeto            | Função                            |
+| ------------------ | --------------------------------- |
+| Spring Data        | Persistência (Repository Pattern) |
+| Spring Security    | Autenticação e autorização        |
+| Spring Cloud       | Microservices e cloud             |
+| Spring Batch       | Processamento em lote             |
+| Spring Session     | Sessões distribuídas              |
+| Spring Integration | Integração entre sistemas         |
+
+## 8. Arquitetura da Aplicação Web
+
+### Fluxo da Requisição
+
+```mermaid
+flowchart TD
+    DB[(Database)] --> Repository
+    Repository --> Service
+    Service --> Controller
+    Controller --> Thymeleaf
+    Thymeleaf --> Browser
+```
 
 
 
