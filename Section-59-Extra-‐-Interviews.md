@@ -1,2 +1,2 @@
-520. [Interview with Marcin Grzejszczak - Lead for Spring Cloud Contract](url)
-521. [Interview with James Labocki of Red Hat](url)
+520. [Interview with Marcin Grzejszczak - Lead for Spring Cloud Contract](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/520-Interview-with-Marcin-Grzejszczak)
+521. [Interview with James Labocki of Red Hat](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/521-Interview-with-James-Labocki-of-Red-Hat)
