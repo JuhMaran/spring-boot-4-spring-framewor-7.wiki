@@ -1,7 +1,6 @@
 _KBE - Revisão de Código do Projeto Spring Boot_
 
-[[SFG Brewery API (1.1)](https://sfg-beer-works.github.io/brewery-api/)](https://sfg-beer-works.github.io/brewery-api/)
-
+[SFG Brewery API (1.1)](https://sfg-beer-works.github.io/brewery-api/)
 Neste vídeo, será realizada uma revisão de código da aplicação Spring Boot que será utilizada no curso.
 
 Na tela, é possível visualizar a definição da API. A aplicação Spring Boot utilizada neste curso é uma aplicação simples baseada em Spring MVC REST.
