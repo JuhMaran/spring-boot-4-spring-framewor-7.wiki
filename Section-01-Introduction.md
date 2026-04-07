@@ -97,19 +97,44 @@ Logo no início, você já vai:
 
 | **Termine o curso**
 
-Problemas comuns:
+**Problemas comuns**
 
 * Pessoas começam e não terminam
 * Isso reduz drasticamente o aprendizado
 
+### Estratégia recomendada
+
+* Bloquear tempo na agenda
+* Estudar como se fosse um compromisso real
 
 
+### Prática com GitHub
 
+Workflow recomendado
 
+1. Fazer fork do repositório
+2. Trabalhar localmente
+3. Comparar com branches do instrutor
 
+### Uso de branches
 
+* Starting branch → início da aula
+* Ending branch → resultado final
 
+👉 Isso permite:
 
+* Ver exatamente o que mudou
+* Comparar com seu código
+
+## 6. Troubleshooting (Habilidade essencial)
+
+Durante o curso, erros vão acontecer.
+
+### Estratégia correta
+
+**1. Ler o Erro (Stack Trace)**
+
+* Muitas vezes o erro diz exatamente o problema
 
 
 
