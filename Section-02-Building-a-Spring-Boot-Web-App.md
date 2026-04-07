@@ -300,3 +300,152 @@ Sem necessidade de:
 * Configurar servidor externo
 
 Essa seção demonstra como o Spring Boot permite criar rapidamente aplicações web completas com alta produtividade e baixo acoplamento.
+
+---
+
+## Tecnologias Utilizadas
+
+* Spring Framework
+  Framework base para desenvolvimento de aplicações Java enterprise (DI, MVC, transações)
+
+* Spring Boot
+  Camada de automação sobre o Spring, responsável por auto-configuration e simplificação do setup
+
+* Spring Data JPA
+  Abstração para persistência de dados baseada em JPA
+
+* Hibernate
+  Implementação da JPA responsável pelo ORM e geração de SQL
+
+* Apache Tomcat
+  Servidor web embutido utilizado para executar a aplicação
+
+* H2 Database
+  Banco de dados em memória utilizado para desenvolvimento e testes
+
+* Thymeleaf
+  Template engine para renderização de páginas HTML dinâmicas
+
+* Apache Maven
+  Ferramenta de build e gerenciamento de dependências
+
+* Spring Initializer
+  Ferramenta para geração de projetos Spring Boot pré-configurados
+
+* Java 25 (LTS)
+  Linguagem base da aplicação
+
+## Principais Conceitos Abordados
+
+### 1. Arquitetura em Camadas (Layered Architecture)
+
+* Separação em:
+  * Controller (entrada HTTP)
+  * Service (regras de negócio)
+  * Repository (acesso a dados)
+* Promove baixo acoplamento e alta coesão
+
+### 2. Padrão MVC (Model-View-Controller)
+
+* **Model** → dados da aplicação (entidades)
+* **View** → renderização (Thymeleaf / HTML)
+* **Controller** → manipulação das requisições
+
+### 3. Auto-Configuration
+
+* Configuração automática baseada no classpath
+* Reduz necessidade de configuração manual
+
+### 4. Starter Dependencies
+
+* Conjuntos de dependências pré-configuradas
+* Exemplo: `spring-boot-starter-web`
+
+### 5. Dependency Injection (DI)
+
+* Inversão de controle gerenciada pelo Spring
+* Objetos são injetados automaticamente
+
+### 6. POJOs (Plain Old Java Objects)
+
+* Classes simples Java
+* Independentes de frameworks
+
+### 7. Persistência com JPA
+
+* Mapeamento objeto-relacional (ORM)
+* Uso de annotations como:
+  * `@Entity`
+  * `@Id`
+  * `@GeneratedValue`
+
+### 8. Relacionamentos entre Entidades
+
+* **Many-to-Many** → Author ↔ Book
+* **One-to-Many** → Publisher → Book
+
+### 9. Spring Data Repositories
+
+* Interfaces como `CrudRepository`
+* CRUD automático sem implementação manual
+
+### 10. Hibernate (ORM)
+
+* Converte objetos Java em SQL
+* Gerencia contexto de persistência
+
+### 11. Banco de Dados em Memória
+
+* Uso do H2
+* Dados voláteis (reset ao reiniciar)
+
+### 12. Inicialização de Dados
+
+* Uso de `CommandLineRunner`
+* Execução automática ao subir a aplicação
+
+### 13. Fluxo de Requisição Web
+
+```mermaid
+flowchart LR
+    A[Client] --> B[Controller]
+    B --> C[Service]
+    C --> D[Repository]
+    D --> E[(Database)]
+    E --> D
+    D --> C
+    C --> B
+    B --> F[View - Thymeleaf]
+    F --> A
+```
+
+### 14. Template Engine (Thymeleaf)
+
+* Geração de HTML dinâmico
+* Integração com Spring MVC
+* Uso de atributos como:
+  * `th:each`
+  * `th:text`
+
+### 15. Embedded Server
+
+* Aplicação roda com servidor embutido (Tomcat)
+* Não requer deploy externo
+
+### 16. Convenção sobre Configuração
+
+* Forte uso de padrões padrão (defaults)
+* Reduz necessidade de configuração manual
+
+### 17. Build e Execução com Maven
+
+* Build automatizado via `pom.xml`
+* Execução via CLI (`mvn spring-boot:run`)
+
+### 18. Redução de Boilerplate
+
+* Uso de abstrações e automação
+* Menos código repetitivo
+
+Esses tópicos representam a base essencial para compreender como uma aplicação web com Spring Boot é estruturada, executada e escalada.
+
