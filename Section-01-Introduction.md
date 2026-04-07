@@ -49,13 +49,58 @@ Ele:
 
 👉 Isso evita sobrecarga cognitiva e melhora retenção.
 
+## 3. Setup do Ambiente (Fundamental)
 
+Antes de programar, você precisa de um ambiente adequado.
 
+### Requisitos principais
 
+* **Java 25 (LTS)**
+* **Spring Boot 4.x**
+* **Spring Framework 7**
+* **Maven 3.9+**
+* **8GB RAM (mínimo), ideal 16GB+**
 
+### Verificação do Ambiente
 
+```bash
+java -version
+javac -version
+mvn -v
+```
 
+Se algum desses falhar:
 
+* Provavelmente o JDK não está instalado corretamente
+
+### IDE
+
+* Recomendado: IntelliJ IDEA (Ultimate ou Community)
+* Alternativas:
+  * Eclipse / STS
+  * NetBeans
+
+👉 O curso é **IDE agnostic**, ou seja, funciona com qualquer IDE.
+
+## 4. Primeira Experiência Prática
+
+Logo no início, você já vai:
+
+* Criar uma aplicação com **Spring Boot**
+* Rodar uma aplicação web simples
+
+👉 Isso é intencional: **aprendizado ativo desde o começo**
+
+## 5. Como Aprender Melhor (Dicas do Instrutor)
+
+### Regra número 1
+
+| **Termine o curso**
+
+Problemas comuns:
+
+* Pessoas começam e não terminam
+* Isso reduz drasticamente o aprendizado
 
 
 
