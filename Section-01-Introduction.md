@@ -132,25 +132,70 @@ Durante o curso, erros vão acontecer.
 
 ### Estratégia correta
 
-**1. Ler o Erro (Stack Trace)**
+#### 1. Ler o Erro (Stack Trace)
 
 * Muitas vezes o erro diz exatamente o problema
 
+#### 2. Altearr uma coisa por vez
 
+❌ Errado: mudar várias coisas  
+✅ Correto: mudar 1 → testar → repetir
 
+#### 3. Usar Debugger
 
+* Breakpoints
+* Inspecionar variáveis
 
+#### 4. Ler documentação (Javadoc)
 
+* Especialmente para bibliotecas externas
 
+#### 5. Pesquisar (Google / Stack Overflow)
 
+👉 Você raramente é o primeiro com aquele erro
 
+## 7. Como Pedir Ajuda (Boa Prática)
 
+### ✅ Faça assim
 
+* Descreva o erro
+* Mostre o stack trace
+* Explique o esperado vs atual
+* Forneça um repositório GitHub
 
+### ❌ Evite
 
+* “Não está funcionando”
+* Prints de tela ilegíveis
+* Código incompleto
 
+## 8. Comunidade e Recursos
 
+Você terá suporte através de:
 
+* **Slack (comunidade do curso)**
+* **Q&A das aulas**
+* **GitHub (código e wiki)**
+
+## 9. Conceito interessante: “Free like a puppy”
+
+O instrutor faz uma analogia:
+
+* Ferramentas gratuitas (IDE)
+* Podem ter custo indireto:
+  * Falta de suporte
+  * Tempo perdido
+
+👉 Em ambiente profissional, **tempo = dinheiro**
+
+## 10. Conclusão da Seção 1
+
+Ao final desta seção, você deve:
+
+* ✅ Ter o ambiente configurado
+* ✅ Entender a estrutura do curso
+* ✅ Saber como estudar corretamente
+* ✅ Estar pronto para começar a programar
 
 
 
