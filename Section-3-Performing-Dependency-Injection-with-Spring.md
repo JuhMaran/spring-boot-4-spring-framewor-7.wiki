@@ -334,22 +334,184 @@ Demonstra:
 
 ## Principais Conceitos
 
-- Baixo acoplamento (Low Coupling)
-- Alta coesão
-- Abstração
-- Modularização
-- ApplicationContext
-- Bean
-- Component Scan
-- Anotações Spring
-- Test Context
-- Injeção automática
-- Integração com JUnit 5
-- Dependency Injection
-- Inversion of Control
-- Baixo acoplamento
-- Testabilidade
-- Lifecycle
-- Callbacks
-- Inicialização e destruição
-- Processamento global de beans
+### Baixo Acoplamento (Low Coupling)
+
+Refere-se à **redução da dependência entre componentes** de um sistema. Em aplicações bem projetadas, classes conhecem apenas o necessário sobre outras classes, evitando dependências rígidas.
+
+* Facilita manutenção e evolução do sistema
+* Permite substituição de implementações sem impacto amplo
+* Amplamente promovido pelo uso de **interfaces** e **Dependency Injection**
+
+### Alta Coesão
+
+Indica o quanto uma classe ou módulo possui **responsabilidades bem definidas e relacionadas entre si**.
+
+* Classes coesas fazem **uma única coisa bem feita**
+* Reduz complexidade
+* Melhora legibilidade e manutenção
+* Está diretamente relacionada ao **Single Responsibility Principle (SRP)**
+
+### Abstração
+
+Consiste em **ocultar detalhes de implementação** e expor apenas o necessário.
+
+* Uso de interfaces e classes abstratas
+* Permite trocar implementações sem afetar consumidores
+* Base para **DIP (Dependency Inversion Principle)**
+
+### Modularização
+
+Divisão do sistema em **módulos independentes e reutilizáveis**.
+
+* Facilita manutenção e escalabilidade
+* Permite desenvolvimento paralelo
+* Reduz impacto de mudanças
+
+## Spring Core
+
+### ApplicationContext
+
+Interface central do Spring responsável por:
+
+* Gerenciar o ciclo de vida dos **beans**
+* Realizar **injeção de dependências**
+* Resolver configurações e propriedades
+
+É o **container IoC** do Spring.
+
+### Bean
+
+Objeto gerenciado pelo Spring.
+
+* Criado, configurado e destruído pelo container
+* Pode ser definido via:
+  * Anotações (`@Component`, `@Service`, etc.)
+  * Configuração Java ou XML
+
+### Component Scan
+
+Mecanismo que permite ao Spring **localizar automaticamente classes anotadas**.
+
+* Busca por:
+  * `@Component`
+  * `@Service`
+  * `@Controller`
+  * `@Repository`
+* Baseado no pacote da classe principal e subpacotes
+
+### Anotações Spring
+
+Utilizadas para configurar o comportamento da aplicação.
+
+Principais exemplos:
+
+* `@Component` → define bean genérico
+* `@Service` → camada de serviço
+* `@Controller` → camada web
+* `@Autowired` → injeta dependência
+* `@Qualifier` → especifica implementação
+* `@Primary` → define bean padrão
+
+## Testes com Spring
+
+### Test Context
+
+Ambiente de execução de testes com suporte ao Spring.
+
+* Inicializa o **ApplicationContext**
+* Permite uso de beans reais em testes
+
+### Injeção Automática
+
+Uso de `@Autowired` para injetar dependências automaticamente.
+
+* Reduz código boilerplate
+* Utiliza o contexto do Spring
+
+### Integração com JUnit 5
+
+Spring integra-se com JUnit 5 através de:
+
+* `@SpringBootTest`
+* Execução de testes com contexto Spring completo
+* Suporte a testes de integração
+
+## Injeção de Dependências e IoC
+
+### Dependency Injection (DI)
+
+Técnica onde dependências são fornecidas externamente.
+
+* Pode ser via:
+  * Construtor (preferido)
+  * Setter
+  * Campo (não recomendado)
+
+### Inversion of Control (IoC)
+
+Princípio onde o controle da criação e gerenciamento de objetos é delegado ao framework.
+
+* Spring controla:
+  * Instanciação
+  * Configuração
+  * Injeção de dependências
+
+### Baixo Acoplamento (Aplicado)
+
+Resultado direto do uso de DI e IoC.
+
+* Componentes independentes
+* Facilidade de substituição
+
+### Testabilidade
+
+Capacidade do código ser facilmente testado.
+
+* DI facilita uso de **mocks**
+* Interfaces permitem substituição de dependências
+* Reduz necessidade de configurações complexas
+
+## Ciclo de Vida dos Beans
+
+### Lifecycle
+
+Define as etapas que um bean percorre dentro do Spring:
+
+1. Instanciação
+2. Injeção de dependências
+3. Inicialização
+4. Uso
+5. Destruição
+
+### Callbacks
+
+Métodos executados em pontos específicos do ciclo de vida.
+
+* Interfaces:
+  * `InitializingBean`
+  * `DisposableBean`
+* Anotações:
+  * `@PostConstruct`
+  * `@PreDestroy`
+
+### Inicialização e Destruição
+
+* Inicialização:
+  * Após injeção de dependências
+  * Configura estado inicial do bean
+* Destruição:
+  * Executada ao encerrar o contexto
+  * Libera recursos
+
+### Processamento Global de Beans
+
+Realizado por `BeanPostProcessor`.
+
+* Intercepta todos os beans
+* Permite:
+  * Modificação
+  * Customização
+  * Aplicação de lógica transversal
+* Métodos principais:
+  * `postProcessBeforeInitialization`
+  * `postProcessAfterInitialization`
