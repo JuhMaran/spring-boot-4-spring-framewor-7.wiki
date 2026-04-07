@@ -88,13 +88,6 @@ Só porque você pode, não significa que deve.
 - Evita acoplamento forte
 - Aplicar com pragmatismo
 
-### Principais Conceitos
-
-- Baixo acoplamento (Low Coupling)
-- Alta coesão
-- Abstração
-- Modularização
-
 ## 32. O Spring Context
 
 Nesta seção, exploramos o **Spring Context**, responsável por:
@@ -116,13 +109,6 @@ Nesta seção, exploramos o **Spring Context**, responsável por:
 3. Bean é criado
 4. Bean é armazenado no contexto
 5. Pode ser recuperado via `getBean()`
-
-### Principais Conceitos
-
-- ApplicationContext
-- Bean
-- Component Scan
-- Anotações Spring
 
 ## 33. Spring Test Context
 
@@ -148,12 +134,6 @@ applicationContext.getBean(MyController.class);
 @Autowired
 MyController myController;
 ```
-
-### Principais Conceitos
-
-- Test Context
-- Injeção automática
-- Integração com JUnit 5
 
 ## 34. Fundamentos de Dependency Injection
 
@@ -200,14 +180,7 @@ Você declara a necessidade, e o sistema fornece o recurso.
 - Programar para interfaces
 - Evitar excesso de DI
 
-### Principais Conceitos
-
-- Dependency Injection
-- Inversion of Control
-- Baixo acoplamento
-- Testabilidade
-
-## 35. Dependências sem Injeção
+### 35. Dependências sem Injeção
 
 Exemplo de implementação sem DI:
 
@@ -359,8 +332,23 @@ Demonstra:
 - Alta flexibilidade
 - Uso raro (casos avançados)
 
-### Principais Conceitos
+## Principais Conceitos
 
+- Baixo acoplamento (Low Coupling)
+- Alta coesão
+- Abstração
+- Modularização
+- ApplicationContext
+- Bean
+- Component Scan
+- Anotações Spring
+- Test Context
+- Injeção automática
+- Integração com JUnit 5
+- Dependency Injection
+- Inversion of Control
+- Baixo acoplamento
+- Testabilidade
 - Lifecycle
 - Callbacks
 - Inicialização e destruição
