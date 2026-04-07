@@ -102,8 +102,12 @@ COPY --from=builder /application/spring-boot-loader/ ./
 COPY --from=builder /application/snapshot-dependencies/ ./
 COPY --from=builder /application/application/ ./
 
-ENTRYPOINT ["java","org.springframework.boot.loader.JarLauncher"]
+ENTRYPOINT ["java","org.springframework.boot.loader.launch.JarLauncher"]
 ```
+
+Observação:  
+
+O `org.springframework.boot.loader.JarLauncher`, foi atualizado para `org.springframework.boot.loader.launch.JarLauncher`
 
 ## 532. KBE - Introduction - Building Docker Images with Maven
 
