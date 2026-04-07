@@ -1,162 +1,170 @@
-Nesta seção, o curso sai da teoria e entra na prática. O objetivo principal é fazer você **construir uma aplicação web funcional com Spring Boot**, mesmo que ainda sem aprofundamento completo nos conceitos.
+_Seção 2: Construindo uma Aplicação Web com Spring Boot_
 
-## 1. Visão geral da seção
+## 11. Introdução à Construção de uma Aplicação Web com Spring Boot
 
-Aqui você aprende:
+Agora que resolvemos a configuração básica inicial, espero que você já tenha o ambiente de desenvolvimento configurado, pois nesta seção do curso vamos mergulhar diretamente no Spring Boot.
 
-* Criar um projeto com Spring Boot
-* Entender a estrutura do projeto
-* Construir uma aplicação web simples (MVC)
-* Persistir dados com JPA
-* Criar relacionamento entre entidades
-* Entender o fluxo completo de uma aplicação
+Vamos construir uma aplicação web muito fundamental usando Spring Boot. Trabalharemos com controllers MVC básicos. Você aprenderá mais sobre isso ao longo desta seção, utilizando templates para renderizar HTML na aplicação web.
 
-👉 A ideia é: aprender fazendo.
+Vamos cobrir bastante conteúdo e avançar em um ritmo relativamente rápido. A ideia aqui é colocar você em prática com o Spring Boot, permitindo que você construa uma aplicação e perceba o quão rapidamente é possível montá-la.
 
-## 2. Tecnologias utilizadas
+Após isso, aprofundaremos em conceitos como dependency injection no Spring Framework, que é um conceito extremamente poderoso. Em seguida, veremos como construir APIs RESTful. Por fim, exploraremos o Project Lombok, que reduz significativamente o código boilerplate.
 
-### Stack principal da seção
+Mas primeiro, vamos iniciar construindo um projeto Spring Boot e uma pequena aplicação web para nos familiarizarmos com o framework.
 
-* Spring Boot 4.x
-* Spring Framework 7
-* Java 25 (LTS)
-* Apache Maven 3.9+
-* Spring Web (Spring MVC)
-* Spring Data JPA
-* Hibernate (implementação JPA)
-* H2 Database (in-memory)
-* Embedded Tomcat
-* Thymeleaf (template engine – introduzido conceitualmente)
+## 12. Introdução ao Spring Boot
 
-## 3. O que é Spring Boot (conceito fundamental)
+Neste conteúdo, vamos apresentar o Spring Framework.
+
+O Spring é o framework Java mais popular para construção de aplicações enterprise. Por “enterprise”, entende-se aplicações altamente escaláveis e confiáveis, como grandes sistemas corporativos e websites de grande porte.
+
+Mais de 60% das empresas que utilizam Java usam Spring — provavelmente esse número é ainda maior.
+
+O Spring evoluiu bastante ao longo do tempo e é amplamente utilizado tanto em aplicações monolíticas quanto em arquiteturas modernas baseadas em microservices.
+
+Ele é comumente utilizado como tecnologia de backend. Em aplicações web modernas, diversas chamadas são feitas do navegador para serviços backend — e frequentemente esses serviços são implementados com Spring.
+
+O Spring Framework foi criado em 2003 por Rod Johnson como uma alternativa mais simples ao J2EE. Ele escreveu o livro “Expert One-on-One J2EE without EJB”, criticando a complexidade do EJB (Enterprise Java Beans), conhecido como “XML Hell”.
+
+O foco do Spring sempre foi o uso de POJOs (Plain Old Java Objects) para simplificar o desenvolvimento.
+
+### Linha do tempo resumida
+
+* 2004 — Spring Framework 1.0
+* 2007 — Spring 2.5 (introdução de annotations)
+* 2009 — Spring 3.0 (configuração via Java)
+* 2014 — Spring Boot 1.0
+* 2017 — Spring 5 (programação reativa)
+* 2022 — Spring 6 + Spring Boot 3 (Java 17+)
 
 ### Spring Framework vs Spring Boot
 
 * **Spring Framework**
+
   * Conjunto de bibliotecas
-  * Ex: DI, Web, Transactions
+  * Inclui Dependency Injection, Web, Transaction Management
+
 * **Spring Boot**
-  * Camada de automação
-  * Resolve configuração manual
-  * Fornece:
-    * Auto-configuration
-    * Starter dependencies
 
-### Fluxo de inicialização do Spring Boot
+  * Ferramenta de automação sobre o Spring Framework
+  * Atua como um “wrapper”
+  * Não pode existir sem o Spring Framework
 
-```mermaid
-flowchart TD
-    A[Main Class @SpringBootApplication] --> B["SpringApplication.run()"]
-    B --> C[Auto Configuration]
-    C --> D[Start Embedded Tomcat]
-    D --> E[Application Ready]
+### Recursos do Spring Boot
+
+* Starter dependencies (dependências pré-configuradas)
+* Auto-configuration baseada no classpath
+* Configuração externa via arquivos ou variáveis de ambiente
+* Logging automático
+* Métricas de performance
+* Health checks
+* Mensagens de erro aprimoradas
+
+### Projetos do ecossistema Spring
+
+* Spring Data — persistência de dados
+* Spring Cloud — sistemas distribuídos
+* Spring Security — autenticação e autorização
+* Spring Session — sessões distribuídas
+* Spring Integration — integração empresarial
+* Spring Batch — processamento batch
+* Spring State Machine — máquina de estados
+
+## 13. Visão Geral da Aplicação Web
+
+Nesta seção, construiremos uma aplicação web simples.
+
+O fluxo será:
+
+* O navegador se comunica via HTTP
+* A aplicação Spring Boot roda na porta 8080
+* Um servidor Tomcat embutido recebe as requisições
+* O Spring Boot processa e retorna HTML
+
+Internamente:
+
+* A aplicação roda dentro da JVM
+* O Tomcat embutido recebe as requisições
+* O Spring MVC Controller processa
+* A lógica é delegada para a camada de serviço
+* Persistência via Spring Data JPA
+* Hibernate gera SQL automaticamente
+* Banco utilizado: H2 (em memória)
+
+### Fluxo da aplicação
+
+* Request → Controller
+* Controller → Service
+* Service → Repository
+* Repository → Database
+* Resposta retorna ao Controller
+* Controller envia dados para o template engine
+* Template gera HTML
+* HTML retorna ao navegador
+
+## 14. Anatomia de um Projeto Spring Boot
+
+O Spring Boot segue o padrão do Maven.
+
+### Estrutura
+
+* `pom.xml` — configuração do build
+* `/target` — artefatos gerados
+* `/src/main/java` — código fonte
+* `/src/main/resources` — arquivos de configuração
+* `/src/test` — testes
+
+### Arquivos específicos do Spring Boot
+
+* `application.properties` ou `application.yaml`
+* `/static` — arquivos estáticos
+* `/templates` — templates HTML
+* `/db/migration` — scripts de banco
+
+### Classe principal
+
+```java
+@SpringBootApplication
+public class DemoApplication {
+  public static void main(String[] args) {
+    SpringApplication.run(DemoApplication.class, args);
+  }
+}
 ```
 
-## 4. Arquitetura da aplicação construída
+* Define ponto de entrada da aplicação
+* Inicia o contexto Spring
+* Executa auto-configuração
 
-A aplicação segue o padrão em camadas:
+## 15. Criando Projeto com Spring Initializer
 
-```mermaid
-flowchart LR
-    Browser -->|HTTP Request| Tomcat
-    Tomcat --> SpringBoot
-    SpringBoot --> Controller
-    Controller --> Service
-    Service --> Repository
-    Repository --> Database["(H2)"]
-    Database --> Repository
-    Repository --> Service
-    Service --> Controller
-    Controller --> Thymeleaf
-    Thymeleaf -->|HTML| Browser
-```
+O Spring Initializer permite gerar um projeto pré-configurado.
 
-### Explicação das camadas
+Configurações usadas:
 
-* **Controller**
-  * Recebe requisições HTTP
-* **Service**
-  * Contém lógica de negócio
-* **Repository**
-  * Acesso a dados (Spring Data JPA)
-* **Domain**
-  * Entidades (POJOs)
+* Maven
+* Java
+* Spring Boot 4.x
+* Dependências:
 
-## 5. Estrutura do projeto (Maven Standard)
+  * Spring Web
+  * Spring Data JPA
+  * H2 Database
 
-```text
-project/
- ├── pom.xml
- ├── src/
- │   ├── main/
- │   │   ├── java/
- │   │   └── resources/
- │   │       ├── application.properties
- │   │       ├── static/
- │   │       └── templates/
- │   └── test/
- │       ├── java/
- │       └── resources/
- └── target/
-```
+## 16. Abrindo Projeto no IntelliJ
 
-### Arquivos importantes
+* Importar projeto Maven
+* IDE reconhece automaticamente o `pom.xml`
+* Dependências são baixadas automaticamente
 
-* `pom.xml` → dependências e build
-* `application.properties` → configuração
-* `@SpringBootApplication` → ponto de entrada
+## 17. Entidades JPA
 
-## 6. Criação do projeto (Spring Initializr)
+Criamos classes POJO:
 
-A aplicação é gerada via **Spring Initializr** com dependências:
+* Author
+* Book
 
-* Spring Web
-* Spring Data JPA
-* H2 Database
-
-## 7. Comandos via CLI
-
-### Verificação do ambiente
-
-```bash
-java -version
-javac -version
-mvn -v
-```
-
-### Build do projeto
-
-```bash
-mvn clean install
-```
-
-ou usando Maven Wrapper:
-
-```bash
-./mvnw clean install
-```
-
-### Executar aplicação
-
-```bash
-mvn spring-boot:run
-```
-
-ou:
-
-```bash
-./mvnw spring-boot:run
-```
-
-### Acessar aplicação
-
-```text
-http://localhost:8080
-```
-
-## 8. Persistência com JPA
-
-### Entidade básica
+### Exemplo
 
 ```java
 @Entity
@@ -171,128 +179,124 @@ public class Author {
 }
 ```
 
-### Conceitos importantes
+## 18. Relacionamentos JPA
 
-* `@Entity` → classe mapeada para tabela
-* `@Id` → chave primária
-* `@GeneratedValue` → geração automática
-* POJO → objeto simples Java
+### Many-to-Many
 
-## 9. Relacionamentos com JPA
+* Um Author pode ter vários Books
+* Um Book pode ter vários Authors
 
-### Many-to-Many (Autor ↔ Livro)
+Uso de:
 
-```mermaid
-erDiagram
-    AUTHOR ||--o{ AUTHOR_BOOK : has
-    BOOK ||--o{ AUTHOR_BOOK : has
-```
+* `@ManyToMany`
+* `@JoinTable`
 
-### Implementação
+## 20. `equals` e `hashCode`
 
-#### Author
+Hibernate utiliza esses métodos para comparar entidades.
 
-```java
-@ManyToMany(mappedBy = "authors")
-private Set<Book> books;
-```
+Estratégia usada:
 
-#### Book
+* Baseada apenas no `id`
+
+## 21. Spring Data Repositories
+
+Exemplo:
 
 ```java
-@ManyToMany
-@JoinTable(
-    name = "author_book",
-    joinColumns = @JoinColumn(name = "book_id"),
-    inverseJoinColumns = @JoinColumn(name = "author_id")
-)
-private Set<Author> authors;
+public interface BookRepository extends CrudRepository<Book, Long> {
+}
 ```
 
-### Conceitos chave
+* Implementação automática
+* CRUD pronto para uso
 
-* `@ManyToMany` → relacionamento bidirecional
-* `@JoinTable` → tabela intermediária
-* `Set` → evita duplicidade
+## 22. Inicialização de Dados
 
-## 10. Spring Data JPA (abstração poderosa)
+Uso de:
 
-Você **não escreve SQL manualmente**.
-
-```mermaid
-flowchart TD
-    A[Repository Interface] --> B[Spring Data JPA]
-    B --> C[Hibernate]
-    C --> D[JDBC]
-    D --> E[Database]
+```java
+@Component
+public class BootstrapData implements CommandLineRunner
 ```
 
-### Benefícios
+* Executado ao iniciar a aplicação
+* Popula banco automaticamente
 
-* Menos código
-* Menos erros
-* Alta produtividade
+## 24. Console H2
 
-## 11. Embedded Server (Tomcat)
+Configuração:
 
-* Não precisa instalar servidor externo
-* Já vem embutido no Spring Boot
-* Porta padrão: **8080**
-
-## 12. Principais conceitos da seção
-
-### Conceitos essenciais
-
-* Spring Boot simplifica configuração
-* Aplicações seguem arquitetura em camadas
-* JPA abstrai persistência
-* Hibernate gera SQL automaticamente
-* Starter dependencies evitam configuração manual
-* Auto-configuration reduz boilerplate
-* Embedded Tomcat elimina necessidade de servidor externo
-
-### Conceitos arquiteturais
-
-* MVC (Model-View-Controller)
-* Separação de responsabilidades
-* Repository Pattern
-* ORM (Object Relational Mapping)
-
-## 13. Fluxo completo da aplicação
-
-```mermaid
-sequenceDiagram
-    participant Browser
-    participant Controller
-    participant Service
-    participant Repository
-    participant DB
-
-    Browser->>Controller: HTTP Request
-    Controller->>Service: Processa lógica
-    Service->>Repository: Busca dados
-    Repository->>DB: Query
-    DB-->>Repository: Dados
-    Repository-->>Service: Resultado
-    Service-->>Controller: Dados
-    Controller-->>Browser: HTML Response
+```properties
+spring.h2.console.enabled=true
 ```
 
-## 14. Conclusão da Seção 2
+Acesso:
 
-Ao final desta seção, você já é capaz de:
+```
+http://localhost:8080/h2-console
+```
 
-* Criar um projeto Spring Boot do zero
-* Entender a estrutura padrão de um projeto
-* Construir uma aplicação web simples
-* Persistir dados com JPA
-* Criar relacionamentos entre entidades
-* Entender o fluxo completo de uma aplicação
+## 25. Introdução ao Spring MVC
 
+MVC = Model + View + Controller
 
+### Definições
 
+* Model → dados (POJO)
+* View → representação (HTML, JSON)
+* Controller → processamento da requisição
 
+## 26. Service Layer
 
+Separação de responsabilidades:
 
+* Controller → recebe requisição
+* Service → lógica de negócio
+* Repository → acesso a dados
 
+## 27. Controller
 
+Exemplo:
+
+```java
+@Controller
+public class BookController {
+
+    @RequestMapping("/books")
+    public String getBooks(Model model) {
+        model.addAttribute("books", bookService.findAll());
+        return "books";
+    }
+}
+```
+
+## 28. Thymeleaf
+
+Template engine para gerar HTML dinâmico.
+
+Exemplo:
+
+```html
+<tr th:each="book : ${books}">
+    <td th:text="${book.id}"></td>
+    <td th:text="${book.title}"></td>
+</tr>
+```
+
+## 29. Revisão Final
+
+O que foi construído:
+
+* Aplicação web funcional
+* Persistência com JPA/Hibernate
+* Banco H2 em memória
+* MVC completo
+* Renderização HTML com Thymeleaf
+
+Sem necessidade de:
+
+* Escrever SQL manual
+* Configurar servidor externo
+
+Essa seção demonstra como o Spring Boot permite criar rapidamente aplicações web completas com alta produtividade e baixo acoplamento.
