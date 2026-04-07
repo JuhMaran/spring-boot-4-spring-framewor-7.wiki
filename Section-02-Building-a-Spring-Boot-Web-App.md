@@ -305,35 +305,16 @@ Essa seção demonstra como o Spring Boot permite criar rapidamente aplicações
 
 ## Tecnologias Utilizadas
 
-* Spring Framework
-  Framework base para desenvolvimento de aplicações Java enterprise (DI, MVC, transações)
-
-* Spring Boot
-  Camada de automação sobre o Spring, responsável por auto-configuration e simplificação do setup
-
-* Spring Data JPA
-  Abstração para persistência de dados baseada em JPA
-
-* Hibernate
-  Implementação da JPA responsável pelo ORM e geração de SQL
-
-* Apache Tomcat
-  Servidor web embutido utilizado para executar a aplicação
-
-* H2 Database
-  Banco de dados em memória utilizado para desenvolvimento e testes
-
-* Thymeleaf
-  Template engine para renderização de páginas HTML dinâmicas
-
-* Apache Maven
-  Ferramenta de build e gerenciamento de dependências
-
-* Spring Initializer
-  Ferramenta para geração de projetos Spring Boot pré-configurados
-
-* Java 25 (LTS)
-  Linguagem base da aplicação
+* **Spring Framework:** Framework base para desenvolvimento de aplicações Java enterprise (DI, MVC, transações)
+* **Spring Boot:** Camada de automação sobre o Spring, responsável por auto-configuration e simplificação do setup
+* **Spring Data JPA:** Abstração para persistência de dados baseada em JPA
+* **Hibernate:** Implementação da JPA responsável pelo ORM e geração de SQL
+* **Apache Tomcat:** Servidor web embutido utilizado para executar a aplicação
+* **H2 Database:** Banco de dados em memória utilizado para desenvolvimento e testes
+* **Thymeleaf:** Template engine para renderização de páginas HTML dinâmicas
+* **Apache Maven:** Ferramenta de build e gerenciamento de dependências
+* **Spring Initializer:** Ferramenta para geração de projetos Spring Boot pré-configurados
+* **Java 25 (LTS):** Linguagem base da aplicação
 
 ## Principais Conceitos Abordados
 
