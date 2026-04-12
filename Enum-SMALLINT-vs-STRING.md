@@ -54,7 +54,7 @@ Já com `@JdbcTypeCode(SqlTypes.SMALLINT)`, estamos controlando o tipo no nível
 
 Em sistemas reais, a prática recomendada é usar `EnumType.STRING` por segurança e manutenção. Em cenários específicos de alta performance, eu optaria por um `AttributeConverter`, para ter controle total do mapeamento sem depender do ordinal.
 
-Se precisar otimizar, podemos mapear explicitamente um código estável no enum, por exemplo:
+Se precisar otimizar, podemos mapear explicitamente um código estável no enum ou até um código numérico controlado, evitando dependência da posição.
 
 **Código String (mais comum)**
 
@@ -116,10 +116,72 @@ public enum BeerStyle {
 }
 ```
 
+### `AttributeConverter` (JPA)
 
+**Converter para String**
 
+```java
+package com.juhmaran.brewery.converters;
 
+import com.juhmaran.brewery.enums.BeerStyle;
+import jakarta.persistence.AttributeConverter;
+import jakarta.persistence.Converter;
 
+@Converter(autoApply = false)
+public class BeerStyleConverter implements AttributeConverter<BeerStyle, String> {
+
+  @Override
+  public String convertToDatabaseColumn(BeerStyle attribute) {
+    return attribute != null ? attribute.getCode() : null;
+  }
+
+  @Override
+  public BeerStyle convertToEntityAttribute(String dbData) {
+    return dbData != null ? BeerStyle.fromCode(dbData) : null;
+  }
+}
+```
+
+**Converter para Integer (otimizado)**
+
+```java
+package com.juhmaran.brewery.converters;
+
+import com.juhmaran.brewery.enums.BeerStyle;
+import jakarta.persistence.AttributeConverter;
+import jakarta.persistence.Converter;
+
+@Converter(autoApply = false)
+public class BeerStyleConverter implements AttributeConverter<BeerStyle, Integer> {
+
+  @Override
+  public Integer convertToDatabaseColumn(BeerStyle attribute) {
+    return attribute != null ? attribute.getCode() : null;
+  }
+
+  @Override
+  public BeerStyle convertToEntityAttribute(Integer dbData) {
+    return dbData != null ? BeerStyle.fromCode(dbData) : null;
+  }
+}
+```
+
+## Por que usar `BeerCategory` ao invés de `@ManyToMany`
+
+Apesar do `@ManyToMany` ser mais simples, ele não é recomendado para sistemas reais mais complexos.
+
+Prefiro modelar explicitamente a tabela de junção como uma entidade, como `BeerCategory`, porque isso transforma o relacionamento em um conceito de domínio, além de permitir maior controle.
+
+### Vantagens
+
+- Permite adicionar atributos no relacionamento (ex: data, prioridade, auditoria);
+- Melhora o controle de consistência e cascata;
+- Evita comportamentos implícitos do Hibernate difíceis de debugar;
+- Fica mais alinhado com DDD e Clean Architecture.
+
+Além disso, o `@ManyToMany` cria um acoplamento forte com o ORM, enquanto a entidade intermediária deixa o modelo mais explícito e evolutivo.
+
+Em projetos mais robustos, podemos evitar completamente `@ManyToMany`, porque ele dificulta evolução do modelo e pode gerar problemas de performance e manutenção. A entidade intermediária deixa o domínio mais claro e preparado para mudanças futuras.
 
 
 
