@@ -43,3 +43,86 @@ Mapeado pela anotação `@Enumerated(EnumType.STRING)`, salva o nome exato da co
 
 * **Use STRING** na maioria dos sistemas empresariais. A segurança contra erros de reordenação e a facilidade de leitura no banco de dados superam o ganho marginal de performance em quase todos os casos.
 * **Use SMALLINT**  apenas em sistemas de altíssima escala onde cada byte economizado é crítico para o custo de armazenamento e velocidade de varredura (ex: logs massivos ou IoT).
+
+## `@JdbcTypeCode(SqlTypes.SMALLINT)` vs `@Enumerated(EnumType.STRING)`
+
+Em JPA/Hibernate, existem duas abordagens principais para persistir enums.
+
+Usando `@Enumerated(EnumType.STRING)`, o valor salvo no banco é o nome do enum, o que traz maior legibilidade, menor acoplamento e segurança contra mudanças na ordem dos enums.
+
+Já com `@JdbcTypeCode(SqlTypes.SMALLINT)`, estamos controlando o tipo no nível do JDBC, geralmente persistindo como valor numérico, o que pode trazer ganho de performance e economia de espaço, mas aumenta o acoplamento com a ordem do enum e pode causar corrupção de dados caso a enumeração seja alterada.
+
+Em sistemas reais, a prática recomendada é usar `EnumType.STRING` por segurança e manutenção. Em cenários específicos de alta performance, eu optaria por um `AttributeConverter`, para ter controle total do mapeamento sem depender do ordinal.
+
+Se precisar otimizar, podemos mapear explicitamente um código estável no enum, por exemplo:
+
+**Código String (mais comum)**
+
+```java
+package com.juhmaran.brewery.enums;
+
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+
+import java.util.Arrays;
+
+@Getter
+@RequiredArgsConstructor
+public enum BeerStyle {
+
+  IPA("IPA"),
+  LAGER("LAGER"),
+  STOUT("STOUT"),
+  PILSNER("PILSNER");
+
+  private final String code;
+
+  public static BeerStyle fromCode(String code) {
+    return Arrays.stream(values())
+      .filter(e -> e.code.equals(code))
+      .findFirst()
+      .orElseThrow(() -> new IllegalArgumentException("Invalid BeerStyle code: " + code));
+  }
+}
+```
+
+**Código numérico controlado (otimizado)**
+
+```java
+package com.juhmaran.brewery.enums;
+
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
+
+import java.util.Arrays;
+
+@Getter
+@RequiredArgsConstructor
+public enum BeerStyle {
+
+  IPA(1),
+  LAGER(2),
+  STOUT(3),
+  PILSNER(4);
+
+  private final int code;
+
+  public static BeerStyle fromCode(int code) {
+    return Arrays.stream(values())
+      .filter(e -> e.code == code)
+      .findFirst()
+      .orElseThrow(() -> new IllegalArgumentException("Invalid BeerStyle code: " + code));
+  }
+}
+```
+
+
+
+
+
+
+
+
+
+
+
