@@ -166,6 +166,57 @@ public class BeerStyleConverter implements AttributeConverter<BeerStyle, Integer
 }
 ```
 
+### Uso na Entidade
+
+```java
+package com.juhmaran.brewery.entities;
+
+import com.juhmaran.brewery.converters.BeerStyleConverter;
+import com.juhmaran.brewery.enums.BeerStyle;
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.util.UUID;
+
+@Getter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+@Entity
+@Table(name = "beers")
+public class Beer {
+
+  @Id
+  private UUID id;
+
+  @Column(nullable = false)
+  @Convert(converter = BeerStyleConverter.class)
+  private BeerStyle beerStyle;
+}
+```
+
+### Script SQL (Flyway)
+
+**Para String**
+
+```sql
+beer_style VARCHAR(20) NOT NULL
+```
+
+**Para Integer**
+
+```sql
+beer_style SMALLINT NOT NULL
+```
+
+### Comparação Final
+
+| Abordagem | Segurança    | Performance | Controle    |
+| --------- | ------------ | ----------- | ----------- |
+| ORDINAL   | ❌ baixa      | ✅ alta      | ❌ nenhuma   |
+| STRING    | ✅ alta       | ⚠️ média    | ❌ limitada  |
+| CONVERTER | ✅ **máxima** | ✅ **alta**  | ✅ **total** |
+
 ## Por que usar `BeerCategory` ao invés de `@ManyToMany`
 
 Apesar do `@ManyToMany` ser mais simples, ele não é recomendado para sistemas reais mais complexos.
