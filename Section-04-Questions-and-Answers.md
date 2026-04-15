@@ -1,28 +1,10 @@
+PARTE 1
+
 ## Conceitos Fundamentais de REST
 
-### 1. O que é REST e por que ele é amplamente adotado?
-
-**Resposta Simples** 
+### 1. O que é REST?
  
 REST (_Representational State Transfer_) é um estilo arquitetural para construção de APIs que utiliza HTTP para manipular recursos, geralmente representados em JSON ou XML.
-
-**Resposta mais Elaborada** 
-
-REST é um estilo arquitetural baseado em recursos, que utiliza HTTP para manipulação de estado via representações (geralmente JSON).
-
-O motivo da adoção massiva não é apenas simplicidade, mas:
-
-* **Baixo acoplamento entre sistemas**
-* **Escalabilidade horizontal facilitada (stateless)**
-* **Uso de infraestrutura web existente (cache, proxies, CDN)**
-
-**Incluíndo Cenário** 
-
-Em um sistema de e-commerce de alto tráfego:
-
-* APIs REST permitem escalar apenas o backend (stateless)
-* Load balancers distribuem requisições sem necessidade de sessão
-* Cache HTTP (ex: GET /products) reduz carga no banco
 
 ### 2. REST é um padrão formal?
 
@@ -292,8 +274,333 @@ Não, mas REST é mais comum atualmente devido à simplicidade.
 
 Desacoplamento, simplicidade e interoperabilidade.
 
+---
 
+PARTE 2 - Avançado
 
+## 1. O que é REST e por que ele é amplamente adotado?
+
+REST é um estilo arquitetural baseado em recursos, que utiliza HTTP para manipulação de estado via representações (geralmente JSON).
+
+O motivo da adoção massiva não é apenas simplicidade, mas:
+
+* **Baixo acoplamento entre sistemas**
+* **Escalabilidade horizontal facilitada (stateless)**
+* **Uso de infraestrutura web existente (cache, proxies, CDN)**
+
+**Cenário real:**
+
+Em um sistema de e-commerce de alto tráfego:
+
+* APIs REST permitem escalar apenas o backend (stateless)
+* Load balancers distribuem requisições sem necessidade de sessão
+* Cache HTTP (ex: GET /products) reduz carga no banco
+
+## 2. REST é realmente stateless na prática?
+
+Sim, por definição. Cada requisição deve conter todas as informações necessárias.
+
+Porém, na prática:
+
+* Autenticação via **JWT** mantém estado no cliente
+* Sessões podem existir via cache distribuído (Redis), mas **não devem ser obrigatórias**
+
+**Cenário real:**
+
+* Em APIs com autenticação JWT:
+
+  * O token carrega contexto do usuário
+  * O servidor não precisa consultar sessão → melhora performance e escalabilidade
+
+## 3. Qual o papel do HTTP em REST?
+
+HTTP não é apenas transporte — ele **define o contrato semântico da API**:
+
+* Métodos → intenção (GET, POST…)
+* Status codes → resultado
+* Headers → metadados e controle
+
+**Cenário real:**
+
+Um erro comum:
+
+* API retorna `200 OK` mesmo em erro de validação
+  👉 Isso quebra observabilidade, monitoramento e clients resilientes
+
+Correto:
+
+* `400 Bad Request` para erro de input
+* `404 Not Found` para recurso inexistente
+
+## 4. Diferença entre POST, PUT e PATCH (nível real de produção)
+
+| Método | Uso                      | Idempotência   |
+| ------ | ------------------------ | -------------- |
+| POST   | Criar recurso            | ❌              |
+| PUT    | Substituir completamente | ✅              |
+| PATCH  | Atualizar parcialmente   | ❌ (nem sempre) |
+
+**Cenário real crítico:**
+
+Imagine um endpoint de pagamento:
+
+```http
+POST /payments
+```
+
+Se o cliente repetir a chamada:
+
+* Pode gerar **cobrança duplicada**
+* Usar **idempotency key**
+* Ou transformar em operação idempotente via PUT
+
+## 5. O que é idempotência e por que importa em sistemas distribuídos?
+
+Idempotência garante que múltiplas execuções produzem o mesmo efeito.
+
+Isso é **essencial em sistemas distribuídos**, pois:
+
+* Retries são inevitáveis (timeouts, falhas de rede)
+* Sem idempotência → inconsistência de dados
+
+**Cenário real:**
+
+* Gateway de pagamento falha após enviar requisição
+* Cliente faz retry
+
+Se endpoint não for idempotente:
+👉 Pedido pode ser duplicado
+
+## 6. Como escolher corretamente status codes?
+
+Não é apenas convenção — é **contrato da API**.
+
+**Boas práticas:**
+
+* `200 OK` → sucesso com retorno
+* `201 Created` → criação
+* `204 No Content` → sucesso sem body
+* `400` → erro do cliente
+* `409 Conflict` → conflito de estado
+* `500` → erro interno
+
+**Cenário real:**
+
+Atualização concorrente:
+
+```http
+PUT /users/1
+```
+
+Se houver conflito:
+👉 retornar `409 Conflict`, não `500`
+
+## 7. O que significa “REST feito errado”?
+
+Erros comuns:
+
+* Usar apenas POST para tudo
+* Ignorar status codes
+* APIs stateful
+* URIs não representarem recursos
+
+**Exemplo ruim:**
+
+```http
+POST /getUser
+```
+
+**Correto:**
+
+```http
+GET /users/{id}
+```
+
+**Cenário real:**
+
+APIs mal desenhadas:
+
+* dificultam versionamento
+* quebram clientes facilmente
+* impedem caching
+
+## 8. Como REST se relaciona com escalabilidade?
+
+REST facilita:
+
+* **Horizontal scaling** (stateless)
+* **Cache HTTP (GET cacheável)**
+* **CDN (conteúdo distribuído)**
+
+**Cenário real:**
+
+Sistema com alto tráfego de leitura:
+
+```http
+GET /products
+```
+
+👉 Pode ser cacheado em:
+
+* CDN
+* API Gateway
+* Reverse proxy (NGINX)
+
+Resultado:
+
+* Menos carga no backend
+* Latência reduzida
+
+## 9. O que é HATEOAS e quando usar?
+
+HATEOAS permite que a API forneça links dinâmicos:
+
+```json
+{
+  "id": 1,
+  "name": "Produto",
+  "links": [
+    { "rel": "update", "href": "/products/1" }
+  ]
+}
+```
+
+**Cenário real:**
+
+* APIs públicas ou exploráveis (ex: APIs externas)
+* Sistemas com workflows dinâmicos
+
+**Na prática:**
+
+* Pouco usado em sistemas internos
+* Muito usado em APIs altamente desacopladas
+
+## 10. Richardson Maturity Model na prática
+
+| Nível | Característica | Uso real     |
+| ----- | -------------- | ------------ |
+| 0     | RPC            | legado       |
+| 1     | Recursos       | básico       |
+| 2     | Verbos HTTP    | padrão atual |
+| 3     | HATEOAS        | avançado     |
+
+**Cenário real:**
+
+* 90% das empresas estão no **nível 2**
+* Nível 3 é raro, mas útil em APIs públicas
+
+## 11. HTTP/1.1 vs HTTP/2 vs HTTP/3 — impacto real
+
+**Resposta (Sênior):**
+
+Para desenvolvimento:
+
+* Sem impacto funcional
+
+Para arquitetura:
+
+* HTTP/2 → multiplexing → menos latência
+* HTTP/3 → QUIC → melhor performance em redes instáveis
+
+**Cenário real:**
+
+* APIs mobile → HTTP/3 melhora experiência em redes móveis instáveis
+
+## 12. Como você debuga uma API REST?
+
+Ferramentas:
+
+* Postman
+* Logs estruturados
+* Tracing distribuído (ex: Zipkin, OpenTelemetry)
+
+**Cenário real:**
+
+Problema: API lenta
+
+Análise:
+
+1. Ver tempo DNS / TCP
+2. Ver latência backend
+3. Ver payload JSON (muito grande?)
+
+## 13. Spring MVC vs WebFlux — decisão arquitetural
+
+| Critério     | MVC         | WebFlux           |
+| ------------ | ----------- | ----------------- |
+| Modelo       | Blocking    | Non-blocking      |
+| Uso          | Tradicional | Alta concorrência |
+| Complexidade | Baixa       | Alta              |
+
+**Cenário real:**
+
+Use WebFlux quando:
+
+* Muitas chamadas I/O (ex: integrações externas)
+* Alta concorrência
+
+Use MVC quando:
+
+* CRUD tradicional
+* Simplicidade é prioridade
+
+## 14. RestTemplate vs WebClient
+
+**Resposta (Sênior):**
+
+* RestTemplate → legado, blocking
+* WebClient → moderno, reativo
+
+**Cenário real:**
+Sistema que chama múltiplas APIs externas:
+
+* WebClient permite paralelismo sem bloquear threads
+
+## 15. Marshalling / Unmarshalling na prática
+
+**Resposta (Sênior):**
+
+* Marshalling → Java → JSON
+* Unmarshalling → JSON → Java
+
+Com Jackson (default do Spring)
+
+**Cenário real:**
+Problemas comuns:
+
+* Campos faltando → erro de deserialização
+* Versionamento quebra contratos
+
+👉 Solução:
+
+* DTOs versionados
+* backward compatibility
+
+## 16. REST e desacoplamento frontend/backend
+
+REST permite que:
+
+* Frontend evolua independentemente
+* Backend seja reescrito sem impacto
+
+**Cenário real:**
+
+* Migrar backend de Java para Node
+* Frontend continua funcionando (mesma API)
+
+## 17. Pergunta clássica de Sênior
+
+### “Como você projetaria uma API REST robusta?”
+
+**Resposta (esperada):**
+
+* Uso correto de HTTP verbs
+* Status codes semânticos
+* Idempotência garantida
+* Versionamento (`/v1`)
+* Tratamento de erros consistente
+* Observabilidade (logs, métricas)
+* Segurança (JWT/OAuth)
 
 
 
