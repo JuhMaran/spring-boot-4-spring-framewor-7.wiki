@@ -491,8 +491,6 @@ HATEOAS permite que a API forneça links dinâmicos:
 
 ## 11. HTTP/1.1 vs HTTP/2 vs HTTP/3 — impacto real
 
-**Resposta (Sênior):**
-
 Para desenvolvimento:
 
 * Sem impacto funcional
@@ -601,32 +599,3 @@ REST permite que:
 * Tratamento de erros consistente
 * Observabilidade (logs, métricas)
 * Segurança (JWT/OAuth)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
