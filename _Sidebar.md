@@ -13,7 +13,7 @@
 1. [Introduction](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-01-Introduction)  
 2. [Building a Spring Boot Web App](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-02-Building-a-Spring-Boot-Web-App)  
 3. [Performing Dependency Injection with Spring](url)  
-4. [Introduction to RESTful Web Services](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Introduction-to-RESTful-Web-Services)  
+4. [Introduction to RESTful Web Services](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-04-Introduction-to-RESTful-Web-Services)  
 5. [Using Project Lombok with Spring Boot](url)  
 6. [Spring MVC Rest Services](url)  
 7. [Spring MockMVC Test with Mockito and JUnit](url)
