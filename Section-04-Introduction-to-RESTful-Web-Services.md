@@ -289,3 +289,7 @@ sequenceDiagram
 
 * Uso de **Project Lombok**
 * Implementação prática com **Spring MVC**
+
+## Perguntas e Respostas para Treinar para Entrevistas
+
+- [Perguntas e Respostas](https://github.com/JuhMaran/spring-boot-4-spring-framewor-7/wiki/Section-04-Questions-and-Answers)
